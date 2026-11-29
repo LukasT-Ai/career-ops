@@ -2,6 +2,32 @@
 
 ## Pendientes
 
+- [ ] https://behavioralhealthguide.org/find/ga/atlanta/psychiatric-nurse-practitioners/ | behavioralhealthguide | psychiatric nurse practitioners
+- [ ] https://www.ziprecruiter.com/Jobs/Medical-Director-Psychiatrist/-in-Atlanta,GA | ziprecruiter |  in Atlanta,GA
+- [ ] https://jobs.practicelink.com/jobs/physician/psychiatry/georgia/&gsessionid=-uk17ra84zx4xkrwrlkl4nudegr68mttdb_lazdgnt7-xm_pierdza/ | jobs | &gsessionid= uk17ra84zx4xkrwrlkl4nudegr68mttdb lazdgnt7 xm pierdza
+- [ ] https://www.locumtenens.com/psychiatry-jobs/physician/california/job-1274760 | locumtenens | job 1274760
+- [ ] https://www.klinikum-karlsruhe.de/einrichtungen/psychiatrische-kliniken/psychiatrie-und-psychotherapeutische-medizin | klinikum-karlsruhe | psychiatrie und psychotherapeutische medizin
+- [ ] https://www.klinikum-stuttgart.de/karriere/job/oberarzt-oberaerztin-psychiatrie-psychotherapie-m-w-d-3477 | klinikum-stuttgart | oberarzt oberaerztin psychiatrie psychotherapie m w d 3477
+- [ ] https://www.stepstone.de/jobs/oberarzt-ärztin-psychiatrie/in-europa?q=Oberarzt/ärztin Psychiatrie | stepstone | in europa
+- [ ] https://www.stepstone.de/jobs/psychiater/in-hessen | stepstone | in hessen
+- [ ] https://www.stepstone.de/jobs/psychiater-in/in-d%C3%BCsseldorf?q=Psychiater%2Fin | stepstone | in d%C3%BCsseldorf
+- [ ] https://www.kliniken.de/fachabteilung/klinik-fuer-psychiatrie-psychotherapie-und-psychosomatik-neubrandenburg-171032F.html | kliniken | klinik fuer psychiatrie psychotherapie und psychosomatik neubrandenburg 171032F.html
+- [ ] https://library.samhsa.gov/sites/default/files/sma16-4982.pdf | library | sma16 4982.pdf
+- [ ] https://www.nejmcareercenter.org/job/1054066/psychiatrist-outpatient-400k/?TrackID=1 | nejmcareercenter | psychiatrist outpatient 400k
+- [ ] https://jobs.practicelink.com/jobs/physician-assistant-associate/psychiatry/california/?page=1 | jobs | california
+- [ ] https://careers.georgia.gov/?field_job_family_target_id=647321&field_location_county_target_id_1=646476 | careers | GA State Jobs
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.ziprecruiter.com/Jobs/Psychologist/-in-Atlanta,GA | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.careerbuilder.com/job-details/medical-director-detroit-mi--cd99b897-311e-4842-b8b8-8a3ae0e7035d | careerbuilder | medical director detroit mi  cd99b897 311e 4842 b8b8 8a3ae0e7035d
+- [ ] https://www.careerbuilder.com/jobs-psychiatrist-in-fl?emp=ALL&pay=0&posted=30&siteid=cbnsv | careerbuilder | jobs psychiatrist in fl
+- [ ] https://facharztvermittlung.de/informationen/facharzt-fur-psychiatrie-und-psychotherapie-m-w-d-in-koln | facharztvermittlung | facharzt fur psychiatrie und psychotherapie m w d in koln
+- [ ] https://www.kimeta.de/krankenhaus-stellenangebote-l%C3%B6hne | kimeta | krankenhaus stellenangebote l%C3%B6hne
+- [ ] https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&was=Facharzt%2F-%C3%A4rztin+-+Psychosomatische+Medizin+und+Psychotherapie&wo=Deutschland | arbeitsagentur | suche
+- [ ] https://karriere.asklepios.com/facharzt-wmd-psychiatrische-institutsambulanz-standort-sel-de-j22712.html | karriere | facharzt wmd psychiatrische institutsambulanz standort sel de j22712.html
+- [ ] https://karriere.vivantes.de/stellenangebote/detail/pflegefachkraft-psychiatrie-avkpsy | karriere | pflegefachkraft psychiatrie avkpsy
+- [ ] https://karriere.charite.de/neuanfang | karriere | neuanfang
+- [ ] https://www.klinikum.uni-heidelberg.de/personen/priv-doz-dr-med-andreas-hug-1813/ | klinikum | priv doz dr med andreas hug 1813
+
 - [ ] https://app.beginlyhealth.com/job/01ky2n1pv2wt8kn3c1af3ayesw | app | 01ky2n1pv2wt8kn3c1af3ayesw
 - [ ] https://www.indeed.com/q-director-behavioral-health-l-georgia-jobs.html | indeed | q director behavioral health l georgia jobs.html
 - [ ] https://headway.co/psychiatrists | headway | psychiatrists

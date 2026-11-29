@@ -2,6 +2,30 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/q-solutions-architect-l-atlanta,-ga-jobs.html | indeed | q solutions architect l atlanta, ga jobs.html
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://www.stepstone.de/jobs/vertriebsmanagement | stepstone | vertriebsmanagement
+- [ ] https://www.virtualvocations.com/job/sales-engineer-cx-solutions-3365054-i.html | virtualvocations | sales engineer cx solutions 3365054 i.html
+- [ ] https://job-boards.greenhouse.io/telnyx54/jobs/7992049003 | telnyx54 | Greenhouse — Telecom
+- [ ] https://jobs.ashbyhq.com/horizon3ai/e36f6fa4-d4f2-41fd-8891-a509468668bf | jobs | e36f6fa4 d4f2 41fd 8891 a509468668bf
+- [ ] https://jobs.ashbyhq.com/Commure | jobs | Commure
+- [ ] https://jobs.ashbyhq.com/whatnot | jobs | whatnot
+- [ ] https://jobs.ashbyhq.com/checkout.com | jobs | checkout.com
+- [ ] https://bravado.co/war-room/posts/for-the-ae-position-inbound-vs-outbound-what-s-a-healthy-mix | bravado | for the ae position inbound vs outbound what s a healthy mix
+- [ ] https://www.ycombinator.com/jobs/role/sales-manager/santa-cruz | ycombinator | santa cruz
+- [ ] https://www.ycombinator.com/jobs/location/boston | ycombinator | boston
+- [ ] https://weworkremotely.com/remote-jobs/experian-account-executive-business-development-sales-healthcare-saas | weworkremotely | experian account executive business development sales healthcare saas
+- [ ] https://weworkremotely.com/remote-jobs/grafana-labs-future-sales-openings-account-executive-us-remote | weworkremotely | grafana labs future sales openings account executive us remote
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-mid-market-east | weworkremotely | gitlab commercial account executive mid market east
+- [ ] https://weworkremotely.com/remote-jobs/mercury-recruiter-sales | weworkremotely | mercury recruiter sales
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-named-west | weworkremotely | gitlab commercial account executive named west
+- [ ] https://www.stellenanzeigen.de/jobs/international-sales-manager/ | stellenanzeigen | international sales manager
+- [ ] https://cult.honeypot.io/reads/be-appreciated-for-your-hard-work | cult | be appreciated for your hard work
+- [ ] https://berlinstartupjobs.com/sales/founding-account-executive-enterprise-m-w-d-lane-one/ | berlinstartupjobs | founding account executive enterprise m w d lane one
+- [ ] https://www.vertriebsmanager.de/personalien?page=66 | vertriebsmanager | personalien
+- [ ] https://germantechjobs.de/en/jobs/Schneider-Electric-GmbH-EcoStruxure-IT-Sales-Account-Managerin | germantechjobs | Schneider Electric GmbH EcoStruxure IT Sales Account Managerin
+- [ ] https://germantechjobs.de/events/React-Day-Berlin-2026-Berlin | germantechjobs | React Day Berlin 2026 Berlin
+
 - [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
 - [ ] https://www.xing.com/jobs/t-key-account-manager-telekommunikation-(m-w) | xing | t key account manager telekommunikation (m w)
 - [ ] https://jobs.ashbyhq.com/ashby/50edd021-cc90-48aa-916a-aead552e4d4f | jobs | 50edd021 cc90 48aa 916a aead552e4d4f

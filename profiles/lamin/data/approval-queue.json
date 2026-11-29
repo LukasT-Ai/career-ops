@@ -5359,6 +5359,22 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "mx1uqb7xswav",
+      "addedAt": "2026-11-29T13:05:09.453Z",
+      "status": "pending",
+      "url": "https://job-boards.greenhouse.io/telnyx54/jobs/7992049003",
+      "company": "telnyx54",
+      "title": "Greenhouse",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "greenhouse",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null
