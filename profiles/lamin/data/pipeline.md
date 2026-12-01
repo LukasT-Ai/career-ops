@@ -2,6 +2,100 @@
 
 ## Pendientes
 
+- [ ] https://mindglobal.com/telecom-expense-management-atlanta-georgia | mindglobal | telecom expense management atlanta georgia
+- [ ] https://www.indeed.com/q-channel-partner-l-atlanta,-ga-jobs.html | indeed | q channel partner l atlanta, ga jobs.html
+- [ ] https://www.indeed.com/q-channel-manager-l-atlanta,-ga-jobs.html | indeed | q channel manager l atlanta, ga jobs.html
+- [ ] https://www.linkedin.com/jobs/cisco-unified-communications-jobs-atlanta-ga?trk=amworks_jserp_redirect | Unknown | Atlanta — LinkedIn Telecom
+- [ ] https://www.linkedin.com/jobs/view/government-account-executive-atlanta-ga-at-t-mobile-2847462486 | t mobile | government account executive atlanta ga
+- [ ] https://www.linkedin.com/jobs/saas-account-executive-jobs-atlanta-ga | Unknown | Atlanta — LinkedIn Telecom
+- [ ] https://www.linkedin.com/jobs/view/account-executive-remote-at-intermedia-cloud-communications-3662638063 | intermedia cloud communications | account executive remote
+- [ ] https://www.linkedin.com/jobs/view/account-executive-microsoft-voice-at-blue-signal-search-3803167787 | blue signal search | account executive microsoft voice
+- [ ] https://www.linkedin.com/jobs/telesales-executive-jobs | Unknown | Atlanta — LinkedIn Telecom
+- [ ] https://www.indeed.com/q-Fiber-Sales-Executive-jobs.html | indeed | q Fiber Sales Executive jobs.html
+- [ ] https://www.vertriebsstellenmarkt.de/job-26291325-Key-Account-Manager-Telekommunikation-m-w-d | vertriebsstellenmarkt | job 26291325 Key Account Manager Telekommunikation m w d
+- [ ] https://de.indeed.com/q-deutsche-telekom-account-manager-jobs.html | de | q deutsche telekom account manager jobs.html
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://de.linkedin.com/jobs/view/nextgen-sales-talent-account-manager-munich-germany-at-ericsson-3073109361 | ericsson | nextgen sales talent account manager munich germany
+- [ ] https://de.linkedin.com/jobs/view/account-manager-business-solutions-m-f-d-at-telef%C3%B3nica-germany-3366756057 | telef%C3%B3nica germany | account manager business solutions m f d
+- [ ] https://de.linkedin.com/jobs/view/account-manager-m-w-d-at-top-itservices-ag-2903334473 | top itservices ag | account manager m w d
+- [ ] https://de.linkedin.com/jobs/regional-sales-account-manager-stellen | Unknown | Germany — LinkedIn Telecom
+- [ ] https://de.linkedin.com/jobs/corporate-sales-account-manager-stellen?trk=expired_jd_redirect | Unknown | Germany — LinkedIn Telecom
+- [ ] https://de.linkedin.com/jobs/global-account-manager-stellen | Unknown | Germany — LinkedIn Telecom
+- [ ] https://de.linkedin.com/jobs/view/account-manager-managed-services-w-m-d-at-ntt-data-business-solutions-germany-3398377665 | ntt data business solutions germany | account manager managed services w m d
+- [ ] https://de.linkedin.com/jobs/view/sales-account-manager-digital-ics-at-renesas-electronics-3192217571 | renesas electronics | sales account manager digital ics
+- [ ] https://de.linkedin.com/jobs/o2-account-manager-stellen | Unknown | Germany — LinkedIn Telecom
+- [ ] https://de.linkedin.com/jobs/view/account-manager-vertrieb-at-wialon-service-deutschland-2734494525 | wialon service deutschland | account manager vertrieb
+- [ ] https://de.linkedin.com/jobs/view/channel-sales-account-manager-global-tech-unicorn!-m-f-d-frankfurt-germany-at-pax8-3296965115 | pax8 | channel sales account manager global tech unicorn! m f d frankfurt germany
+- [ ] https://www.jobleads.com/us/job/account-manager-voice-collaboration-remote-if-local-to-the-northeast--united-states--ebcd2e1ba31d4002ae27748061bb06ece | jobleads | account manager voice collaboration remote if local to the northeast  united states  ebcd2e1ba31d4002ae27748061bb06ece
+- [ ] https://snap-dial.com/what-is-ucaas/ | snap-dial | what is ucaas
+- [ ] https://remotejobs.org/remote-jobs/account-executive-hiring-in-the-following-states-uttxflwancmnok-frontline-call-center | remotejobs | account executive hiring in the following states uttxflwancmnok frontline call center
+- [ ] https://cxtoday.com/teams-first-or-ccaas-first-what-contact-center-buyers-need-to-decide-lanids-cs-0247 | cxtoday | teams first or ccaas first what contact center buyers need to decide lanids cs 0247
+- [ ] https://jobs.ashbyhq.com/meter/7cd78426-3b9a-4501-844c-aa1da5f1e2aa | jobs | 7cd78426 3b9a 4501 844c aa1da5f1e2aa
+- [ ] https://jobs.ashbyhq.com/litmus | jobs | litmus
+- [ ] https://jobs.ashbyhq.com/illuin/75def07d-f209-43cc-a811-0d00cb808a55 | jobs | 75def07d f209 43cc a811 0d00cb808a55
+- [ ] https://jobs.ashbyhq.com/brightwheel/04c0be3c-0299-4b9e-8989-a7354efac42e | jobs | 04c0be3c 0299 4b9e 8989 a7354efac42e
+- [ ] https://jobs.ashbyhq.com/finout/38b1c0e9-81f9-480b-abfd-05c06bca16d4 | jobs | 38b1c0e9 81f9 480b abfd 05c06bca16d4
+- [ ] https://jobs.ashbyhq.com/thread-ai/8855a00c-f6e8-4159-8ae9-69921723c5ec | jobs | 8855a00c f6e8 4159 8ae9 69921723c5ec
+- [ ] https://jobs.lever.co/deleteme/7568e0bc-f79f-48e0-be82-b72e50cae5ce | deleteme | Lever — Telecom
+- [ ] https://jobs.lever.co/sonatype/8ec00ed5-c14a-47c9-bef9-14ea96934abd | sonatype | Lever — Telecom
+- [ ] https://www.repvue.com/companies/Aircall | repvue | Aircall
+- [ ] https://www.careerbuilder.com/jobs-telecommunications-in-ga?emp=ALL&pay=0&posted=30&siteid=cbnsv | careerbuilder | jobs telecommunications in ga
+- [ ] https://www.careerbuilder.com/jobs-sales-in-atlanta,ga | careerbuilder | jobs sales in atlanta,ga
+- [ ] https://www.careerbuilder.com/job/JD90B167G8SQQ3L3PVD | careerbuilder | JD90B167G8SQQ3L3PVD
+- [ ] https://www.careerbuilder.com/job/J3P092755XY2DZ06P5R | careerbuilder | J3P092755XY2DZ06P5R
+- [ ] https://www.careerbuilder.com/jobs-personal-lines-account-manager-in-atlanta,ga | careerbuilder | jobs personal lines account manager in atlanta,ga
+- [ ] https://monster.com/jobs/q-sales-account-executive-jobs-l-atlanta,-ga.aspx | monster | q sales account executive jobs l atlanta, ga.aspx
+- [ ] https://www.monster.com/salary/q-software-account-executive-l-atlanta-ga | monster | q software account executive l atlanta ga
+- [ ] https://angel.co/company/decile-1/jobs/1829839-account-execuity | angel | 1829839 account execuity
+- [ ] https://angel.co/company/hubspot/jobs/789582-account-executive-french-speaking-saas-sales | angel | 789582 account executive french speaking saas sales
+- [ ] https://angel.co/company/walkme-2/jobs/977555-account-executive-mid-market-sales | angel | 977555 account executive mid market sales
+- [ ] https://angel.co/company/agilone/jobs/597897-enterprise-sales-account-executive | angel | 597897 enterprise sales account executive
+- [ ] https://www.ycombinator.com/jobs/role/operations/boston | ycombinator | boston
+- [ ] https://www.ycombinator.com/jobs/role/support/south-san-francisco | ycombinator | south san francisco
+- [ ] https://www.ycombinator.com/jobs/location/san-mateo | ycombinator | san mateo
+- [ ] https://app.welcometothejungle.com/jobs/UmhadDZS | app | UmhadDZS
+- [ ] https://weworkremotely.com/remote-jobs/upsun-senior-account-executive | weworkremotely | upsun senior account executive
+- [ ] https://weworkremotely.com/remote-saas-jobs | weworkremotely | remote saas jobs
+- [ ] https://weworkremotely.com/remote-jobs/tailscale-enterprise-account-executive | weworkremotely | tailscale enterprise account executive
+- [ ] https://www.kimeta.de/account-stellenangebote-dachau | kimeta | account stellenangebote dachau
+- [ ] https://www.kimeta.de/stellenangebote-account-manager-systemhaus | kimeta | stellenangebote account manager systemhaus
+- [ ] https://www.kimeta.de/account-manager-jobs-konstanz | kimeta | account manager jobs konstanz
+- [ ] https://www.stellenanzeigen.de/job/senior-account-manager-itk-w-m-d-in-nuernberg-oder-muenchen-nuernberg-sde-92586/ | stellenanzeigen | senior account manager itk w m d in nuernberg oder muenchen nuernberg sde 92586
+- [ ] https://www.stellenanzeigen.de/stellenangebote/stuttgart/it-vertrieb/ | stellenanzeigen | it vertrieb
+- [ ] https://www.stellenanzeigen.de/stellenangebote/griesstaett/it-vertrieb/ | stellenanzeigen | it vertrieb
+- [ ] https://www.stellenanzeigen.de/stellenangebote/gross-umstadt/it-vertrieb/ | stellenanzeigen | it vertrieb
+- [ ] https://www.jobware.de/jobs--fuer-aussendienst-im-vertrieb | jobware | jobs  fuer aussendienst im vertrieb
+- [ ] https://www.monster.de/stellenangebot/account-manager-international-m-w-d-bonn-bonn-07--ce82c8ac-f53c-403b-bea3-7f7e33631b6a | monster | account manager international m w d bonn bonn 07  ce82c8ac f53c 403b bea3 7f7e33631b6a
+- [ ] https://www.monster.de/stellenangebot/partner-account-manager-w-m-d-d%C3%BCsseldorf-07--5832bb90-d7ea-431b-9115-a13c8f2e84e9 | monster | partner account manager w m d d%C3%BCsseldorf 07  5832bb90 d7ea 431b 9115 a13c8f2e84e9
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001267664-S | arbeitsagentur | 10001 1001267664 S
+- [ ] https://recruiting.gruenderszene.de/jobs/search/sales?co=APPsolute+Mobility+GmbH&jt=Vollzeit | recruiting | sales
+- [ ] https://recruiting.gruenderszene.de/jobs/56415895-sales-manager-m-w-d-bei-lawpilots-gmbh | recruiting | 56415895 sales manager m w d bei lawpilots gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/46982970-sales-representative-m-w-d-bei-mexs | recruiting | 46982970 sales representative m w d bei mexs
+- [ ] https://recruiting.gruenderszene.de/jobs/42075246-sales-manager-vertrieb-m-w-d-bei-stackfuel-gmbh | recruiting | 42075246 sales manager vertrieb m w d bei stackfuel gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/49010496-after-sales-account-manager-m-w-d-bei-personio-gmbh | recruiting | 49010496 after sales account manager m w d bei personio gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/58611428-sales-agent-m-w-d-bei-movinga-gmbh | recruiting | 58611428 sales agent m w d bei movinga gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/64478374-sales-account-manager-m-w-d-dach-camping-bookability-bei-pincamp-adac-camping-gmbh | recruiting | 64478374 sales account manager m w d dach camping bookability bei pincamp adac camping gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/61426471-sales-manager-tax-m-w-d-bei-kontist-gmbh | recruiting | 61426471 sales manager tax m w d bei kontist gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/54587344-sales-manager-m-w-d-bei-construyo | recruiting | 54587344 sales manager m w d bei construyo
+- [ ] https://recruiting.gruenderszene.de/jobs/91938611-account-manager-in-m-w-d-grunderszene-jobborse-bei-business-insider-deutschland-gmbh | recruiting | 91938611 account manager in m w d grunderszene jobborse bei business insider deutschland gmbh
+- [ ] https://www.yourfirm.de/job/hyand-group/account-manager-fuer-partner-und-plattformen-m-w-d/yf28903619/ | yourfirm | yf28903619
+- [ ] https://www.yourfirm.de/job/sophos/it-account-manager-mwd-innendienst-wiesbaden---4373097/ | yourfirm | it account manager mwd innendienst wiesbaden   4373097
+- [ ] https://www.salesjob.de/blog/salestipps/business-development-manager-job-gehalt/ | salesjob | business development manager job gehalt
+- [ ] https://www.vertriebsmanager.de/jobs/archiv/vertriebsleiter-sme-direct-sales-mw-region-nord-hamburg-telefonica-sa-12941680 | vertriebsmanager | vertriebsleiter sme direct sales mw region nord hamburg telefonica sa 12941680
+- [ ] https://www.vertriebsmanager.de/jobs/key-account-manager?page=5 | vertriebsmanager | key account manager
+- [ ] https://www.vertriebsmanager.de/jobs/product+manager | vertriebsmanager | product+manager
+- [ ] https://it-jobs.de/account-manager-m-w-d-fur-softwarelosungen-in-wurzburg_ers-MTAwMDEtMTAwMTM5MDQ3OC1TIDE | it-jobs | account manager m w d fur softwarelosungen in wurzburg ers MTAwMDEtMTAwMTM5MDQ3OC1TIDE
+- [ ] https://it-jobs.de/it-vertriebsmitarbeiter-in/ | it-jobs | it vertriebsmitarbeiter in
+- [ ] https://en.it-jobs.de/marketplace-manager/ | en | marketplace manager
+- [ ] https://t3n.de/jobs/kategorie/business-development | t3n | business development
+- [ ] https://t3n.de/jobs/job/oddity/senior-account-manager-all-genders/ | t3n | senior account manager all genders
+- [ ] https://t3n.de/jobs/job/mmv-bank-gmbh/junior-business-development-manager-m-w-d/2/ | t3n | 2
+- [ ] https://t3n.de/jobs/job/prime-capital-ag/sales-support-specialist-m-w-d-asset-management/ | t3n | sales support specialist m w d asset management
+- [ ] https://germantechjobs.de/jobs/mimacom-GmbH-Digital-Solutions-Sales-Specialist-mwd | germantechjobs | mimacom GmbH Digital Solutions Sales Specialist mwd
+- [ ] https://germantechjobs.de/en/salaries/Cloud/Frankfurt/all | germantechjobs | all
+- [ ] https://germantechjobs.de/jobs/all/Hamburg | germantechjobs | Hamburg
+- [ ] https://germantechjobs.de/en/events/Hamburg-DevFest-2026-Hamburg | germantechjobs | Hamburg DevFest 2026 Hamburg
+
 - [ ] https://www.indeed.com/q-solutions-architect-l-atlanta,-ga-jobs.html | indeed | q solutions architect l atlanta, ga jobs.html
 - [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
 - [ ] https://www.stepstone.de/jobs/vertriebsmanagement | stepstone | vertriebsmanagement

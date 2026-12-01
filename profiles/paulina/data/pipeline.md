@@ -2,6 +2,51 @@
 
 ## Pendientes
 
+- [ ] https://www.medicaldirectorco.com/medical-director-georgia/ | medicaldirectorco | medical director georgia
+- [ ] https://www.indeed.com/q-healthcare-director-l-atlanta,-ga-jobs.html | indeed | q healthcare director l atlanta, ga jobs.html
+- [ ] https://www.linkedin.com/jobs/view/psychiatric-mental-health-nurse-practitioner-at-cerebral-3255802981 | cerebral | psychiatric mental health nurse practitioner
+- [ ] https://www.linkedin.com/jobs/view/psychiatric-mental-health-np-at-children-s-healthcare-of-atlanta-3245857941 | children s healthcare of atlanta | psychiatric mental health np
+- [ ] https://www.linkedin.com/jobs/private-practice-in-psychiatry-and-psychotherapy-psychiatrist-jobs | Unknown | GA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/child-and-adolescent-psychiatrist-jobs-los-angeles-metropolitan-area | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/view/psychiatrist-redwood-city-ca-at-mindful-health-solutions-3080797909 | mindful health solutions | psychiatrist redwood city ca
+- [ ] https://www.linkedin.com/jobs/psychiatric-technician-jobs-los-angeles-ca | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/view/psychiatrist-facey-medical-group-at-health-ecareers-2900869385 | health ecareers | psychiatrist facey medical group
+- [ ] https://www.linkedin.com/jobs/psychiatric-nurse-practitioner-jobs-california | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/psychiatric-nurse-jobs-los-angeles-ca | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/google-psychology-jobs-los-angeles-ca | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/psychiatrist-jobs-san-mateo-ca | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/view/psychiatry-at-sutter-health-bay-area-3584693367 | sutter health bay area | psychiatry
+- [ ] https://www.stepstone.de/jobs/oberarzt-ärztin-psychiatrie/in-europa?q=Oberarzt/ärztin Psychiatrie | stepstone | in europa
+- [ ] https://de.indeed.com/karriere-guide/karriereplanung/fachkrankenpfleger-psychiatrie | de | fachkrankenpfleger psychiatrie
+- [ ] https://www.generation-psy.de/berufsbild/ | generation-psy | berufsbild
+- [ ] https://www.integration.samhsa.gov/integrated-care-models/primary-care-in-behavioral-health | integration | primary care in behavioral health
+- [ ] https://library.samhsa.gov/sites/default/files/pep19-olderadults-smi.pdf | library | pep19 olderadults smi.pdf
+- [ ] https://www.samhsa.gov/libraries/evidence-based-practices-resource-center | samhsa | evidence based practices resource center
+- [ ] https://www.integration.samhsa.gov/research | integration | research
+- [ ] https://www.nejmcareercenter.org/job/1053755/physician-md-do-psychiatrist-inpatient-psychiatry-opportunity-in-st-louis/?TrackID=1 | nejmcareercenter | physician md do psychiatrist inpatient psychiatry opportunity in st louis
+- [ ] https://www.nejmcareercenter.org/job/1054566/psychiatrist-md-do-/?TrackID=1 | nejmcareercenter | psychiatrist md do 
+- [ ] https://www.nejmcareercenter.org/job/1053593/psychiatrist/?TrackID=1 | nejmcareercenter | psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1054590/psychiatrist-new-inpatient-facilities/?TrackID=1 | nejmcareercenter | psychiatrist new inpatient facilities
+- [ ] https://www.healthecareers.com/job/psychiatrist-inpatient/13047573 | healthecareers | 13047573
+- [ ] https://www.healthecareers.com/job/psychiatry-adult-outpatient-psychiatrist-physician-schenectady-ny/11331391 | healthecareers | 11331391
+- [ ] https://jobs.practicelink.com/jobs/1028827/psychiatry/physician/california/mindful-health-solutions/ | jobs | mindful health solutions
+- [ ] https://www.practicelink.com/jobs/Clinical_Psych_Mental_Health_Counseling-Psychology-Soquel-California.html | practicelink | Clinical Psych Mental Health Counseling Psychology Soquel California.html
+- [ ] https://jobs.practicelink.com/jobs/1428144/psychiatry/physician/california/medvidi-health/ | jobs | medvidi health
+- [ ] https://www.practicematch.com/physicians/jobs/psychiatry&gsessionid=pAAn-Ryax_c34d15xpqBPZoCgzLJlfFq7rOfUlJTSfV5MzuaCyXD1g | practicematch | psychiatry&gsessionid=pAAn Ryax c34d15xpqBPZoCgzLJlfFq7rOfUlJTSfV5MzuaCyXD1g
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.ziprecruiter.com/Jobs/Independent-Contractor-Psychiatrist/--in-Georgia | ziprecruiter |   in Georgia
+- [ ] https://www.careerbuilder.com/job/J3M1RW78WDTJSYLGQ86 | careerbuilder | J3M1RW78WDTJSYLGQ86
+- [ ] https://www.careerbuilder.com/job/J3S0B26STJ9QF6K6M62 | careerbuilder | J3S0B26STJ9QF6K6M62
+- [ ] https://www.careerbuilder.com/job/J3R1DN6VVH9ZDRM4GG9 | careerbuilder | J3R1DN6VVH9ZDRM4GG9
+- [ ] https://www.careerbuilder.com/job/J3W57J78XM15KBTXF76 | careerbuilder | J3W57J78XM15KBTXF76
+- [ ] https://facharztvermittlung.de/informationen/facharzt-fur-kinder-und-jugendpsychiatrie-und-psychotherapie-m-w-d-in-leipzig | facharztvermittlung | facharzt fur kinder und jugendpsychiatrie und psychotherapie m w d in leipzig
+- [ ] https://www.kimeta.de/stellenangebot/ameos-gruppe/oberarzt-m-w-d-fuer-die-psychiatrie/932374783.html | kimeta | 932374783.html
+- [ ] https://www.jobware.de/jobs--fuer-herne | jobware | jobs  fuer herne
+- [ ] https://www.charite.de/fileadmin/user_upload/microsites/beauftragte/frauenbeauftragte/Karriere/Karrierleitfaden_2016.pdf | charite | Karrierleitfaden 2016.pdf
+- [ ] https://www.klinikum.uni-heidelberg.de/zentrum-fuer-psychosoziale-medizin-zpm/ueber-das-zentrum/lehre-ausbildung/ppia | klinikum | ppia
+- [ ] https://www.dgppn.de/_Resources/Persistent/dcac11aab039792c850a7f8409ea2cd039399c39/2026-04-20neustadtinholstein.pdf | dgppn | 2026 04 20neustadtinholstein.pdf
+- [ ] https://www.medi-karriere.de/psychologie-jobs/loehne/ | medi-karriere | loehne
+
 - [ ] https://behavioralhealthguide.org/find/ga/atlanta/psychiatric-nurse-practitioners/ | behavioralhealthguide | psychiatric nurse practitioners
 - [ ] https://www.ziprecruiter.com/Jobs/Medical-Director-Psychiatrist/-in-Atlanta,GA | ziprecruiter |  in Atlanta,GA
 - [ ] https://jobs.practicelink.com/jobs/physician/psychiatry/georgia/&gsessionid=-uk17ra84zx4xkrwrlkl4nudegr68mttdb_lazdgnt7-xm_pierdza/ | jobs | &gsessionid= uk17ra84zx4xkrwrlkl4nudegr68mttdb lazdgnt7 xm pierdza

@@ -5375,6 +5375,38 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "mx4pp6s3b1ms",
+      "addedAt": "2026-12-01T13:07:37.491Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/deleteme/7568e0bc-f79f-48e0-be82-b72e50cae5ce",
+      "company": "deleteme",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
+    },
+    {
+      "id": "mx4pp6s73fhs",
+      "addedAt": "2026-12-01T13:07:37.495Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/sonatype/8ec00ed5-c14a-47c9-bef9-14ea96934abd",
+      "company": "sonatype",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null
