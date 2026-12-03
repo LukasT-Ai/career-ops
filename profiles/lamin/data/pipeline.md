@@ -2,6 +2,47 @@
 
 ## Pendientes
 
+- [ ] https://builtin.com/jobs/atlanta/sales/account-management | builtin | account management
+- [ ] https://ortelcom.com/business-fiber-internet-atlanta-georgia/ | ortelcom | business fiber internet atlanta georgia
+- [ ] https://www.vensearch.com/vendors/cox-business | vensearch | cox business
+- [ ] https://www.theladders.com/jobs/solution-architect-jobs,atlanta-ga | theladders | solution architect jobs,atlanta ga
+- [ ] https://www.linkedin.com/jobs/telesales-jobs-atlanta-ga | Unknown | Atlanta — LinkedIn Telecom
+- [ ] https://www.linkedin.com/jobs/saas-jobs-atlanta-ga | Unknown | Atlanta — LinkedIn Telecom
+- [ ] https://vertriebsjobs.com/job/account-manager-all-genders-telekommunikation/ | vertriebsjobs | account manager all genders telekommunikation
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://freehire.me/jobs/key-account-manager-telecom-solutions-m-w-d-delta-electronics-emea-765sksnh | freehire | key account manager telecom solutions m w d delta electronics emea 765sksnh
+- [ ] https://www.remoteanywherejob.com/en/job/job_93f86613-f784-4f9a-9f3c-7fa7df63152f | remoteanywherejob | job 93f86613 f784 4f9a 9f3c 7fa7df63152f
+- [ ] https://www.themuse.com/hiring/location/munich-germany/keyword/account-executive | themuse | account executive
+- [ ] https://www.remoteanywherejob.com/en/job/enterprise-account-executive-99622 | remoteanywherejob | enterprise account executive 99622
+- [ ] https://airespring.com/managed-sd-wan-security | airespring | managed sd wan security
+- [ ] https://www.remoteanywherejob.com/en/job/client-account-executive-mid-market-99631 | remoteanywherejob | client account executive mid market 99631
+- [ ] https://job-boards.greenhouse.io/telnyx54/jobs/7991780003&gsessionid=N4Wy4n02Cv_IN7fThwBpt7leIgKHZ27X4hpXx4XG7XsbqxTrzSaiRw | telnyx54 | Greenhouse — Telecom
+- [ ] https://jobs.ashbyhq.com/temporal/fc3931d3-b259-4a22-91f5-d5a16751ecbc | jobs | fc3931d3 b259 4a22 91f5 d5a16751ecbc
+- [ ] https://jobs.ashbyhq.com/crusoe/919d39ff-a45a-4cb6-9c4c-1daae9ea06dd | jobs | 919d39ff a45a 4cb6 9c4c 1daae9ea06dd
+- [ ] https://jobs.ashbyhq.com/nexos-ai/74e8c5eb-92d9-4970-890f-20382c8c3857 | jobs | 74e8c5eb 92d9 4970 890f 20382c8c3857
+- [ ] https://www.google.com/accounts/signin | google | signin
+- [ ] https://silvercreekmodular.com/ | silvercreekmodular | CTIA Jobs
+- [ ] https://silvercreekmodular.com/client-portal/ | silvercreekmodular | client portal
+- [ ] https://silvercreekmodular.com/our-team/ | silvercreekmodular | our team
+- [ ] https://silvercreekmodular.com/contact/ | silvercreekmodular | contact
+- [ ] https://silvercreekmodular.com/contactus/ | silvercreekmodular | contactus
+- [ ] https://silvercreekmodular.com/register/ | silvercreekmodular | register
+- [ ] https://silvercreekmodular.com/feed/ | silvercreekmodular | feed
+- [ ] https://community.revgenius.com/x/intros/msg_Rla7YfPyMq8u/introduction-sneha-agarwal-with-6-years-experience | community | introduction sneha agarwal with 6 years experience
+- [ ] https://www.careerbuilder.com/jobs-telecommunications-in-ga | careerbuilder | jobs telecommunications in ga
+- [ ] https://angel.co/company/segment/jobs/784447-account-executive-commercial-organizations | angel | 784447 account executive commercial organizations
+- [ ] https://www.ycombinator.com/jobs/role/product-manager/boston | ycombinator | boston
+- [ ] https://app.otta.com/jobs/QNFqewpK/company | app | company
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205481571-S | arbeitsagentur | 10000 1205481571 S
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375022679-DT-S | arbeitsagentur | 12444 563465375022679 DT S
+- [ ] https://recruiting.gruenderszene.de/jobs/search/sales?city=Berlin&co=Productsup&jt=Vollzeit | recruiting | sales
+- [ ] https://it-jobs.de/software-sales-manager/ | it-jobs | software sales manager
+- [ ] https://it-jobs.de/it-solution-manager/ | it-jobs | it solution manager
+- [ ] https://en.it-jobs.de/data-exchange-manager/ | en | data exchange manager
+- [ ] https://it-jobs.de/digital-product-manager/ | it-jobs | digital product manager
+- [ ] https://germantechjobs.de/jobs/Adecco-Personaldienstleistungen-GmbH-Sales-Managerin-IT-Systemlsungen | germantechjobs | Adecco Personaldienstleistungen GmbH Sales Managerin IT Systemlsungen
+- [ ] https://germantechjobs.de/en/events/TechRiders-Summit-Cologne | germantechjobs | TechRiders Summit Cologne
+
 - [ ] https://mindglobal.com/telecom-expense-management-atlanta-georgia | mindglobal | telecom expense management atlanta georgia
 - [ ] https://www.indeed.com/q-channel-partner-l-atlanta,-ga-jobs.html | indeed | q channel partner l atlanta, ga jobs.html
 - [ ] https://www.indeed.com/q-channel-manager-l-atlanta,-ga-jobs.html | indeed | q channel manager l atlanta, ga jobs.html

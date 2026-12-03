@@ -2,6 +2,43 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/q-Psychiatric-Mental-Health-Nurse-Practitioner-l-Georgia-jobs.html | indeed | q Psychiatric Mental Health Nurse Practitioner l Georgia jobs.html
+- [ ] https://shallowfordwellness.com/what-we-treat/ | shallowfordwellness | what we treat
+- [ ] https://shallowfordwellness.com/mental-health-treatment-programs-atlanta/ | shallowfordwellness | mental health treatment programs atlanta
+- [ ] https://www.linkedin.com/jobs/view/psychiatrist-milledgeville-at-state-of-georgia-2802447497 | state of georgia | psychiatrist milledgeville
+- [ ] https://www.linkedin.com/jobs/view/staff-psychiatrist-at-newport-healthcare-2814401234 | newport healthcare | staff psychiatrist
+- [ ] https://acamed.ch/job/facharzt-psychiatrie/ | acamed | facharzt psychiatrie
+- [ ] https://emc-adam.de/jobs-stellenangebote-oberarzt-psychiatrie | emc-adam | jobs stellenangebote oberarzt psychiatrie
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-m-w-d-psychiatrie-und-psychotherapie-379668-1a-1 | aerztestellen | facharzt m w d psychiatrie und psychotherapie 379668 1a 1
+- [ ] https://aerztestellen.aerzteblatt.de/de/stellen/psychiatrie-und-psychotherapie-uebersicht/bayern | aerztestellen | bayern
+- [ ] https://www.google.com/ | google | DE — Marburger Bund Stellenbörse
+- [ ] https://search.google/ | search | DE — Marburger Bund Stellenbörse
+- [ ] https://en.wikipedia.org/wiki/Google | en | Google
+- [ ] https://about.google/company-info/ | about | company info
+- [ ] https://about.google/ | about | DE — Marburger Bund Stellenbörse
+- [ ] https://ai.google/ | ai | DE — Marburger Bund Stellenbörse
+- [ ] https://blog.google/ | blog | DE — Marburger Bund Stellenbörse
+- [ ] https://www.google.com.nf/webhp?gl=nf&hl=en&gws_rd=cr&pws=0 | google | webhp
+- [ ] https://www.google.com/chrome/ | google | chrome
+- [ ] https://accounts.google.com/ | accounts | DE — Marburger Bund Stellenbörse
+- [ ] https://www.stepstone.de/jobs/oberarzt-ärztin-psychiatrie/in-europa?q=Oberarzt/ärztin Psychiatrie | stepstone | in europa
+- [ ] https://www.stepstone.de/jobs/psychiatrie_psychotherapie/in-berlin | stepstone | in berlin
+- [ ] https://www.kliniken.de/fachabteilung/allgemeine-psychiatrietagesklinik-burg-161367F.html | kliniken | allgemeine psychiatrietagesklinik burg 161367F.html
+- [ ] https://www.kliniken.de/fachabteilung/universitaetsklinik-fuer-neuroradiologie-magdeburg-161429F.html | kliniken | universitaetsklinik fuer neuroradiologie magdeburg 161429F.html
+- [ ] https://www.samhsa.gov/about/careers/behavioral-health-workforce/careers-by-state?field_bwc_state_value=Georgia | samhsa | careers by state
+- [ ] https://www.nejmcareercenter.org/job/1040616/psychiatrist/ | nejmcareercenter | psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1055958/attending-psychiatrist-inpatient-adult-and-adolescent-services/?TrackID=1 | nejmcareercenter | attending psychiatrist inpatient adult and adolescent services
+- [ ] https://www.practicematch.com/physicians/jobs/psychiatry//pasco/?employmentType=3 | practicematch | pasco
+- [ ] https://www.medicaleconomics.com/view/from-the-waiting-room-to-the-weight-room-reinventing-mens-mental-health | medicaleconomics | from the waiting room to the weight room reinventing mens mental health
+- [ ] https://jobs.chronicle.com/jobs/saratoga-springs/ | jobs | saratoga springs
+- [ ] https://careers.insidehighered.com/jobs/1138/ | careers | 1138
+- [ ] https://careers.insidehighered.com/jobs/counseling/north-america/2/ | careers | 2
+- [ ] https://careers.georgia.gov/post-doctoral-fellow | careers | post doctoral fellow
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.careerbuilder.com/job-details/psychiatrist-columbus-ga--5abf9935-1d16-4dde-862a-8a387e074ba5 | careerbuilder | psychiatrist columbus ga  5abf9935 1d16 4dde 862a 8a387e074ba5
+- [ ] https://jobs.schoen-klinik.de/Oberarzt-mwd-Psychiatrie-und-Psychotherapie-in-Rendsburg-de-j14455.html | jobs | Oberarzt mwd Psychiatrie und Psychotherapie in Rendsburg de j14455.html
+- [ ] https://www.klinikum.uni-heidelberg.de/personen/dr-phil-dipl-psych-corinne-neukel-1972/ | klinikum | dr phil dipl psych corinne neukel 1972
+
 - [ ] https://www.medicaldirectorco.com/medical-director-georgia/ | medicaldirectorco | medical director georgia
 - [ ] https://www.indeed.com/q-healthcare-director-l-atlanta,-ga-jobs.html | indeed | q healthcare director l atlanta, ga jobs.html
 - [ ] https://www.linkedin.com/jobs/view/psychiatric-mental-health-nurse-practitioner-at-cerebral-3255802981 | cerebral | psychiatric mental health nurse practitioner
