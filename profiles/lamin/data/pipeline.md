@@ -2,6 +2,31 @@
 
 ## Pendientes
 
+- [ ] https://www.glassdoor.com/Job/key-account-manager-telecom-jobs-SRCH_KO0,27.htm | glassdoor | key account manager telecom jobs SRCH KO0,27.htm
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004116565-S | arbeitsagentur | 10001 1004116565 S
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://www.salasungorecruitment.com/job/key-account-manager-it-solutions-5328030 | salasungorecruitment | key account manager it solutions 5328030
+- [ ] https://www.virtualvocations.com/job/account-executive-enterprise-sales-3373353-i.html | virtualvocations | account executive enterprise sales 3373353 i.html
+- [ ] https://freehire.me/jobs/account-executive-enterprise-and-direct-sales-development-us-remote-airespring-2osoycvm | freehire | account executive enterprise and direct sales development us remote airespring 2osoycvm
+- [ ] https://www.datatelco.com/solutions/managed-communications/ucaas | datatelco | ucaas
+- [ ] https://freehire.me/jobs/managed-enterprise-account-executive-us-remote-airespring-b3gsby3q | freehire | managed enterprise account executive us remote airespring b3gsby3q
+- [ ] https://www.virtualvocations.com/job/managed-enterprise-account-executive-3373354-i.html | virtualvocations | managed enterprise account executive 3373354 i.html
+- [ ] https://jobs.ashbyhq.com/Rasa/83f79edd-ae22-48de-9c1a-352c6ecd302b | jobs | 83f79edd ae22 48de 9c1a 352c6ecd302b
+- [ ] https://www.careerbuilder.com/job-details/commercial-account-manager-atlanta-ga--a4c88a2c-bd0c-418e-8d79-5cfec870b330 | careerbuilder | commercial account manager atlanta ga  a4c88a2c bd0c 418e 8d79 5cfec870b330
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-named-east | weworkremotely | gitlab commercial account executive named east
+- [ ] https://weworkremotely.com/remote-jobs/snowflake-account-executive-latin-america | weworkremotely | snowflake account executive latin america
+- [ ] https://jobware.de/jobs/account-manager/stuttgart | jobware | stuttgart
+- [ ] https://www.jobware.de/job/fachkraft-fuer-arbeitssicherheit-hse-manager-in-m-w-d-bereich-rechenzentren-064150033 | jobware | fachkraft fuer arbeitssicherheit hse manager in m w d bereich rechenzentren 064150033
+- [ ] https://www.jobware.de/job/sachbearbeiter-vertriebsinnendienst-customer-account-manager-m-w-d-063747337 | jobware | sachbearbeiter vertriebsinnendienst customer account manager m w d 063747337
+- [ ] https://www.jobware.de/job/technischer-vertriebsmitarbeiter-key-account-manager-m-w-d-063374528 | jobware | technischer vertriebsmitarbeiter key account manager m w d 063374528
+- [ ] https://www.monster.de/stellenangebot/account-manager-m-w-d-kiel-10--660650ec-dfef-4cd7-9d67-4c2d63e016dd | monster | account manager m w d kiel 10  660650ec dfef 4cd7 9d67 4c2d63e016dd
+- [ ] https://cult.honeypot.io/reads/cant-find-company-fit | cult | cant find company fit
+- [ ] https://techjourney.it-jobs.de/en/ | techjourney | en
+- [ ] https://t3n.de/jobs/job/miles-mobility-gmbh/business-development-manager-in-mit-fokus-geschaeftsgebietentwicklung | t3n | business development manager in mit fokus geschaeftsgebietentwicklung
+- [ ] https://germantechjobs.de/en/salaries/Architect/Dusseldorf/Senior | germantechjobs | Senior
+- [ ] https://germantechjobs.de/jobs/DevOps/all | germantechjobs | all
+- [ ] https://germantechjobs.de/events/SQL-Server-Konferenz-2027-Berlin | germantechjobs | SQL Server Konferenz 2027 Berlin
+
 - [ ] https://builtin.com/jobs/atlanta/sales/account-management | builtin | account management
 - [ ] https://ortelcom.com/business-fiber-internet-atlanta-georgia/ | ortelcom | business fiber internet atlanta georgia
 - [ ] https://www.vensearch.com/vendors/cox-business | vensearch | cox business
