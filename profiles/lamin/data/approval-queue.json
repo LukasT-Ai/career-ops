@@ -5423,6 +5423,22 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "mxdabzr6syo1",
+      "addedAt": "2026-12-07T13:07:23.202Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/octoenergy",
+      "company": "octoenergy",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null

@@ -2,6 +2,35 @@
 
 ## Pendientes
 
+- [ ] https://www.glassdoor.com/Job/atlanta-healthcare-management-jobs-SRCH_IL.0,7_IC1155583_KO8,29.htm | glassdoor | atlanta healthcare management jobs SRCH IL.0,7 IC1155583 KO8,29.htm
+- [ ] https://www.linkedin.com/jobs/psychiatrist-jobs-honolulu-hi | Unknown | GA — LinkedIn Psychiatry
+- [ ] https://dewiki.de/Lexikon/Facharzt_f%C3%BCr_Psychiatrie_und_Psychotherapie | dewiki | Facharzt f%C3%BCr Psychiatrie und Psychotherapie
+- [ ] https://freehire.me/jobs/facharzt-fur-psychiatrie-fur-die-allgemeinpsychiatrie-als-oberarztin-oberarzt-w-m-d-arztevermittlung-siiri-schutz-h7qzqibn | freehire | facharzt fur psychiatrie fur die allgemeinpsychiatrie als oberarztin oberarzt w m d arztevermittlung siiri schutz h7qzqibn
+- [ ] https://www.cricinfo.com/series/indian-premier-league-2024-1410320/stats | cricinfo | stats
+- [ ] https://en.wikipedia.org/wiki/2024_Indian_Premier_League | en | 2024 Indian Premier League
+- [ ] https://www.ipl-stats.com/season/2024 | ipl-stats | 2024
+- [ ] https://www.ipl.com/series/indian-premier-league-2024-128471/stats | ipl | stats
+- [ ] https://www.crictracker.com/t20/ipl-indian-premier-league/archives-ipl-2024/stats/ | crictracker | stats
+- [ ] https://sports.ndtv.com/ipl-2024/stats | sports | stats
+- [ ] https://www.ipl-stats.com/season/2024/stats | ipl-stats | stats
+- [ ] https://iplrecords.com/ipl-seasons/2024 | iplrecords | 2024
+- [ ] https://www.cricbuzz.com/cricket-series/7607/indian-premier-league-2024/stats | cricbuzz | stats
+- [ ] https://www.cricbuzz.com/cricket-series/7607/indian-premier-league-2024 | cricbuzz | indian premier league 2024
+- [ ] https://www.stepstone.de/jobs/oberarzt-ärztin-psychiatrie/in-europa?q=Oberarzt/ärztin Psychiatrie | stepstone | in europa
+- [ ] https://www.kliniken.de/fachabteilung/klinik-und-poliklinik-fuer-psychiatrie-und-psychotherapie-greifswald-171001F.html | kliniken | klinik und poliklinik fuer psychiatrie und psychotherapie greifswald 171001F.html
+- [ ] https://fachaerztejobs.de/ratgeber/psychiater-ausbildungswege-und-spezialisierungen | fachaerztejobs | psychiater ausbildungswege und spezialisierungen
+- [ ] https://www.practicematch.com/physicians/jobs/psychiatry&gsessionid=LzacSNQY0vbf52lX7bum_48JEjYWqMMJq6BWNpHrHH8JOSxGYD8_sw | practicematch | psychiatry&gsessionid=LzacSNQY0vbf52lX7bum 48JEjYWqMMJq6BWNpHrHH8JOSxGYD8 sw
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.careerbuilder.com/job/J3T7VY62BV9KC0QQ2GG | careerbuilder | J3T7VY62BV9KC0QQ2GG
+- [ ] https://www.jobware.de/job/facharzt-m-w-d-fuer-allgemeinmedizin-oder-innere-medizin-mzg-klinik-schanzenberg-062103872 | jobware | facharzt m w d fuer allgemeinmedizin oder innere medizin mzg klinik schanzenberg 062103872
+- [ ] https://www.jobware.de/job/oberarzt-m-w-d-psychosomatik-063565319 | jobware | oberarzt m w d psychosomatik 063565319
+- [ ] https://www.helios-gesundheit.de/karriere/standorte/leipzig/das-sind-wir/parkklinikum/pflege-funktionsdienst/pflegefachkraefte-psychiatrie/kurzbewerbung-pflegefachkraft-psychiatrie/ | helios-gesundheit | kurzbewerbung pflegefachkraft psychiatrie
+- [ ] https://jobs.schoen-klinik.de/Chefarzt-mwd-fuer-Psychosomatische-Medizin-und-Psychothera-de-j16178.html | jobs | Chefarzt mwd fuer Psychosomatische Medizin und Psychothera de j16178.html
+- [ ] https://jobs.schoen-klinik.de/Sozialarbeiter-mwd-Psychiatrie-in-Rendsburg-de-j16139.html | jobs | Sozialarbeiter mwd Psychiatrie in Rendsburg de j16139.html
+- [ ] https://jobs.schoen-klinik.de/Facharzt-mwd-psychiatrische-Institutsambulanz-in-Rendsburg-de-j15723.html | jobs | Facharzt mwd psychiatrische Institutsambulanz in Rendsburg de j15723.html
+- [ ] https://www.klinikum.uni-heidelberg.de/jobs-am-ukhd/ | klinikum | jobs am ukhd
+- [ ] https://www.dgppn.de/_Resources/Persistent/bf4ab1817ad5647e6bb991d54afa2cc34ffd2269/2026-08-10bernburg2.pdf | dgppn | 2026 08 10bernburg2.pdf
+
 - [ ] https://www.indeed.com/q-clinical-director-behavioral-health-l-atlanta,-ga-jobs.html | indeed | q clinical director behavioral health l atlanta, ga jobs.html
 - [ ] https://www.psychiatrie-koertner.de/ | psychiatrie-koertner | DE — Facharzt Psychiatrie
 - [ ] https://www.stepstone.de/jobs/oberarzt-ärztin-psychiatrie/in-europa?q=Oberarzt/ärztin Psychiatrie | stepstone | in europa

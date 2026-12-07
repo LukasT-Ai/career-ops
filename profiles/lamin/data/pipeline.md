@@ -2,6 +2,27 @@
 
 ## Pendientes
 
+- [ ] https://freehire.me/jobs/channel-manager-the-channel-standard-xesxjgqy | freehire | channel manager the channel standard xesxjgqy
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://getfreelancer.com/jobs/enterprise-account-executive-berlin-mwd-5287ed4f | getfreelancer | enterprise account executive berlin mwd 5287ed4f
+- [ ] https://talent.emcap.com/companies/zoom/jobs/92097168-account-executive-enterprise-south-germany | talent | 92097168 account executive enterprise south germany
+- [ ] https://www.cloudcommunications.com/technology/ucaas | cloudcommunications | ucaas
+- [ ] https://freehire.me/jobs/account-executive-enterprise-and-direct-sales-development-us-remote-airespring-gmpb5zi5 | freehire | account executive enterprise and direct sales development us remote airespring gmpb5zi5
+- [ ] https://freehire.me/jobs/managed-enterprise-account-executive-us-remote-airespring-mz6wno26 | freehire | managed enterprise account executive us remote airespring mz6wno26
+- [ ] https://landingroles.com/jobs/account-executive-nice-ee645d0b | landingroles | account executive nice ee645d0b
+- [ ] https://jobs.ashbyhq.com/bland/ba9e3ca6-a132-4fe2-9886-42f80100e062 | jobs | ba9e3ca6 a132 4fe2 9886 42f80100e062
+- [ ] https://jobs.lever.co/octoenergy | octoenergy | Lever — Telecom
+- [ ] https://www.indeed.com/q-Sales-jobs.html | indeed | q Sales jobs.html
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/msg_tpJfa9ePcnC4/enterprise-account-executive-job-opening-at-ai-sta | community | enterprise account executive job opening at ai sta
+- [ ] https://www.repvue.com/companies/ruckus | repvue | ruckus
+- [ ] https://angel.co/company/datacoral/jobs/480320-account-executive | angel | 480320 account executive
+- [ ] https://angel.co/company/evisort/jobs/702271-account-executive-enterprise | angel | 702271 account executive enterprise
+- [ ] https://weworkremotely.com/remote-jobs/samsara-enterprise-account-executive | weworkremotely | samsara enterprise account executive
+- [ ] https://www.jobware.de/job/senior-account-manager-commercial-w-m-d-064084172 | jobware | senior account manager commercial w m d 064084172
+- [ ] https://www.jobware.de/job/account-manager-w-m-d-064045542 | jobware | account manager w m d 064045542
+- [ ] https://www.jobware.de/jobs--fuer-vertriebsprofi | jobware | jobs  fuer vertriebsprofi
+- [ ] https://jobs.karriere.de/stellenanzeigen-arbeitgeber--Bechtle-Remarketing-GmbH--123126.html | jobs | stellenanzeigen arbeitgeber  Bechtle Remarketing GmbH  123126.html
+
 - [ ] https://www.glassdoor.com/Job/key-account-manager-telecom-jobs-SRCH_KO0,27.htm | glassdoor | key account manager telecom jobs SRCH KO0,27.htm
 - [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004116565-S | arbeitsagentur | 10001 1004116565 S
 - [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
