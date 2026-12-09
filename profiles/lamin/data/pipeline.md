@@ -2,6 +2,70 @@
 
 ## Pendientes
 
+- [ ] https://www.jobleads.com/us/job/account-executive--atlanta--edae43ef6bf0fde7c48801d50e7da495a | jobleads | account executive  atlanta  edae43ef6bf0fde7c48801d50e7da495a
+- [ ] https://www.greenatlanta.com/telecom-services-in-atlanta/ | greenatlanta | telecom services in atlanta
+- [ ] https://www.linkedin.com/jobs/senior-solutions-consultant-jobs-atlanta-ga | Unknown | Atlanta — Solutions Consultant
+- [ ] https://www.linkedin.com/jobs/view/commercial-account-executive-mid-market-at-hootsuite-2731840521 | hootsuite | commercial account executive mid market
+- [ ] https://www.linkedin.com/jobs/view/account-executive-at-iheartmedia-3012628405 | iheartmedia | account executive
+- [ ] https://www.indeed.com/cmp/Vatic-Outsourcing | indeed | Vatic Outsourcing
+- [ ] https://www.indeed.com/cmp/Momentum-Telecom/salaries/Account-Executive/Atlanta-GA | indeed | Atlanta GA
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004099238-S | arbeitsagentur | 10001 1004099238 S
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://techsalesjobs.org/jobs/3af184bc-14c4-48fb-961f-ac2eee0b633d | techsalesjobs | 3af184bc 14c4 48fb 961f ac2eee0b633d
+- [ ] https://www.comnetgmbh.com/key_account_manager.html | comnetgmbh | key account manager.html
+- [ ] https://www.recanorm.de/en/careers/areas-of-work/sales/key-account/ | recanorm | key account
+- [ ] https://www.a11.com/career/8708558002 | a11 | 8708558002
+- [ ] https://de.linkedin.com/jobs/view/regional-account-manager-north-germany-at-fortinet-3173987084 | fortinet | regional account manager north germany
+- [ ] https://netify.co.uk/sd-wan-sase-for-hybrid-remote-work/ | netify | sd wan sase for hybrid remote work
+- [ ] https://puzzel.teamtailor.com/jobs/8856823-account-executive-netherlands | puzzel | 8856823 account executive netherlands
+- [ ] https://remoteok.com/remote-jobs/remote-large-enterprise-account-executive-contact-center-as-a-service-sprinklr-126525 | remoteok | remote large enterprise account executive contact center as a service sprinklr 126525
+- [ ] https://www.remoteanywherejob.com/en/job/account-executive-mid-market-101428 | remoteanywherejob | account executive mid market 101428
+- [ ] https://job-boards.greenhouse.io/telnyx54/jobs/7994838003 | telnyx54 | Greenhouse — Telecom
+- [ ] https://job-boards.greenhouse.io/telnyx54/jobs/7991971003 | telnyx54 | Greenhouse — Telecom
+- [ ] https://jobs.ashbyhq.com/linqapp/c9f493ad-a9fa-4eac-8c5a-03395564a03a | jobs | c9f493ad a9fa 4eac 8c5a 03395564a03a
+- [ ] https://jobs.ashbyhq.com/sophos | jobs | sophos
+- [ ] https://jobs.ashbyhq.com/quo/5e02c134-f360-4d3b-b353-9e9f2f27bbf8 | jobs | 5e02c134 f360 4d3b b353 9e9f2f27bbf8
+- [ ] https://jobs.ashbyhq.com/signalwire | jobs | signalwire
+- [ ] https://jobs.lever.co/jobgether/4c036773-26f2-496b-b879-756de88f659f | jobgether | Lever — Telecom
+- [ ] https://jobs.lever.co/auxia/d1d0a769-8d12-4871-9437-572f006247be | auxia | Lever — Telecom
+- [ ] https://jobs.lever.co/macquarietechnologygroup | macquarietechnologygroup | Lever — Telecom
+- [ ] https://secure.login.gov/ | secure | Telecom Careers
+- [ ] https://login.salesforce.com/login/sessionserver190.html | login | sessionserver190.html
+- [ ] https://www.nordstromrack.com/clearance?msockid=132ae8afa2f669fd2e48f085a3e16831 | nordstromrack | clearance
+- [ ] https://www.amazon.com/sale-clearance-today/s?k=sale+clearance+today | amazon | s
+- [ ] https://www.nordstrom.com/browse/sale?msockid=132ae8afa2f669fd2e48f085a3e16831 | nordstrom | sale
+- [ ] https://www.repvue.com/companies/ATT | repvue | ATT
+- [ ] https://www.ziprecruiter.com/Jobs/Saas-Account-Manager/-in-Atlanta,GA | ziprecruiter |  in Atlanta,GA
+- [ ] https://builtin.com/jobs/dallas-fort-worth/sales/sales-developement | builtin | sales developement
+- [ ] https://builtin.com/job/director-sales-eastern-us/8467707 | builtin | 8467707
+- [ ] https://angel.co/company/urbanleap/jobs/1445939-account-executive | angel | 1445939 account executive
+- [ ] https://www.ycombinator.com/jobs/role/finance/london | ycombinator | london
+- [ ] https://app.welcometothejungle.com/jobs/18qIKMuy | app | 18qIKMuy
+- [ ] https://app.welcometothejungle.com/jobs/RsRpdaYK | app | RsRpdaYK
+- [ ] https://app.welcometothejungle.com/jobs/MkF5RGJC | app | MkF5RGJC
+- [ ] https://weworkremotely.com/remote-jobs/lattice-account-executive-mid-market | weworkremotely | lattice account executive mid market
+- [ ] https://weworkremotely.com/remote-jobs/asana-enterprise-account-executive | weworkremotely | asana enterprise account executive
+- [ ] https://weworkremotely.com/remote-jobs/city-detect-account-executive | weworkremotely | city detect account executive
+- [ ] https://www.jobware.de/job/key-account-manager-m-w-d-064402245 | jobware | key account manager m w d 064402245
+- [ ] https://www.jobware.de/job/beratung-and-verkauf-von-telekommunikationsmedien-060495300?jw_chl_seg=mlt | jobware | beratung and verkauf von telekommunikationsmedien 060495300
+- [ ] https://stellenangebot.monster.de/key-account-manager-vertrieb-wärmepumpe-deutschland-west-m-w-d-münster-nordrhein-westfalen-de-ait-deutschland-gmbh/224625658 | stellenangebot | 224625658
+- [ ] https://berlinstartupjobs.com/sales/sales-development-representative-sdr-part-time-german-or-french-speaker-hypd-ai/ | berlinstartupjobs | sales development representative sdr part time german or french speaker hypd ai
+- [ ] https://berlinstartupjobs.com/sales/sales-development-representative-m-w-d-calima/ | berlinstartupjobs | sales development representative m w d calima
+- [ ] https://recruiting.gruenderszene.de/jobs/53513612-sales-manager-m-w-d-bei-consetto-gmbh | recruiting | 53513612 sales manager m w d bei consetto gmbh
+- [ ] https://business.yourfirm.de/dpo/ | business | dpo
+- [ ] https://karriere.de/mein-naechster-job/jobsuche-in-corona-zeiten-top-jobangebote-fuer-optimistische-bewerber/ | karriere | jobsuche in corona zeiten top jobangebote fuer optimistische bewerber
+- [ ] https://jobs.karriere.de/stellenanzeigen-arbeitgeber--Corning-Services-GmbH--176372.html | jobs | stellenanzeigen arbeitgeber  Corning Services GmbH  176372.html
+- [ ] https://jobs.karriere.de/stellenanzeigen-arbeitgeber--mobilcom-debitel-GmbH--108141.html | jobs | stellenanzeigen arbeitgeber  mobilcom debitel GmbH  108141.html
+- [ ] https://jobs.karriere.de/stellenanzeigen-arbeitgeber--Mobilfunkinfrastrukturgesellschaft-mbH--262728.html | jobs | stellenanzeigen arbeitgeber  Mobilfunkinfrastrukturgesellschaft mbH  262728.html
+- [ ] https://www.salesjob.de/jobs/vertrieb-jobs-frankfurt-am-main/ | salesjob | vertrieb jobs frankfurt am main
+- [ ] https://en.it-jobs.de/it-sales-manager/ | en | it sales manager
+- [ ] https://en.it-jobs.de/it-outsourcing-manager/ | en | it outsourcing manager
+- [ ] https://en.it-jobs.de/it-transformation-manager/ | en | it transformation manager
+- [ ] https://en.it-jobs.de/cafm-application-manager/ | en | cafm application manager
+- [ ] https://en.it-jobs.de/it-process-manager/ | en | it process manager
+- [ ] https://en.it-jobs.de/digital-product-manager/ | en | digital product manager
+- [ ] https://jobs.golem.de/job/detail/vertriebsmitarbeiter-sales-professional-m-w-d-der-software-produkte.1089680415.html | jobs | vertriebsmitarbeiter sales professional m w d der software produkte.1089680415.html
+
 - [ ] https://freehire.me/jobs/channel-manager-the-channel-standard-xesxjgqy | freehire | channel manager the channel standard xesxjgqy
 - [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
 - [ ] https://getfreelancer.com/jobs/enterprise-account-executive-berlin-mwd-5287ed4f | getfreelancer | enterprise account executive berlin mwd 5287ed4f

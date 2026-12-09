@@ -2,6 +2,51 @@
 
 ## Pendientes
 
+- [ ] https://www.psychologytoday.com/us/psychiatrists/ga/atlanta?category=bluecross-and-blueshield | psychologytoday | atlanta
+- [ ] https://www.avantpsychiatry.com/about-us | avantpsychiatry | about us
+- [ ] https://insightfulpsychiatry.com/psychiatrist-in-california/ | insightfulpsychiatry | psychiatrist in california
+- [ ] https://lucidbehavioralhealth.com/services/telepsychiatry-california/ | lucidbehavioralhealth | telepsychiatry california
+- [ ] https://www.linkedin.com/jobs/psychiatrist-jobs-orange-ca | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/view/staff-psychiatrist-at-newport-healthcare-2854516397 | newport healthcare | staff psychiatrist
+- [ ] https://www.linkedin.com/jobs/psychiatry-jobs-lakewood-ca | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/assistenzarzt-m-w-d-weiterbildung-zum-facharzt-m-w-d-fuer-psychiatrie-und-psychotherapie-0 | aerztestellen | assistenzarzt m w d weiterbildung zum facharzt m w d fuer psychiatrie und psychotherapie 0
+- [ ] https://www.praktischarzt.de/psychiatrie-psychotherapie/koeln/ | praktischarzt | koeln
+- [ ] https://en.wikipedia.org/wiki/Antonio_Johnson_(defensive_back) | en | Antonio Johnson (defensive back)
+- [ ] https://www.espn.com/nfl/player/_/id/4429168/antonio-johnson | espn | antonio johnson
+- [ ] https://www.pro-football-reference.com/players/J/JohnAn07.htm | pro-football-reference | JohnAn07.htm
+- [ ] https://www.jaguars.com/team/players-roster/antonio-johnson/ | jaguars | antonio johnson
+- [ ] https://en.wikipedia.org/wiki/Antonio_Johnson | en | Antonio Johnson
+- [ ] https://247sports.com/player/antonio-johnson-46051895/ | 247sports | antonio johnson 46051895
+- [ ] https://www.pff.com/nfl/players/antonio-johnson/124326 | pff | 124326
+- [ ] https://www.stepstone.de/jobs/psychiatrie/in-hagen_nordrhein-westfalen | stepstone | in hagen nordrhein westfalen
+- [ ] https://www.stepstone.de/stellenangebote--Oberarzt-Psychiatrie-Psychotherapie-Region-Zwickau-m-w-d-SHC-306-1196-MS-Zwickau-meinestadt-de--13001765-inline.html | stepstone | stellenangebote  Oberarzt Psychiatrie Psychotherapie Region Zwickau m w d SHC 306 1196 MS Zwickau meinestadt de  13001765 inline.html
+- [ ] https://www.kliniken.de/fachabteilung/tagesklinik-fuer-kinder-und-jugendpsychiatrie-psychotherapie-und-psychosomatik-atelierstrasse-170959F.html | kliniken | tagesklinik fuer kinder und jugendpsychiatrie psychotherapie und psychosomatik atelierstrasse 170959F.html
+- [ ] https://www.cchr.de/prescription-for-violence/supplement/six-ways-to-say-no-to-psychiatric-drugging.html | cchr | six ways to say no to psychiatric drugging.html
+- [ ] https://library.samhsa.gov/sites/default/files/pep19-fact-br.pdf | library | pep19 fact br.pdf
+- [ ] https://988crisissystemshelp.samhsa.gov/sites/default/files/2024-11/Model%20Behavioral%20Health%20Crisis%20Services%20Definitions_Public%20Comment_508_0.pdf | 988crisissystemshelp | Model%20Behavioral%20Health%20Crisis%20Services%20Definitions Public%20Comment 508 0.pdf
+- [ ] https://www.healthcarejobsite.com/job/p-medical-director-l-keller-tx-jobs.html | healthcarejobsite | p medical director l keller tx jobs.html
+- [ ] https://www.nejmcareercenter.org/jobs/psychiatry/recruitment-consultant/ | nejmcareercenter | recruitment consultant
+- [ ] https://www.nejmcareercenter.org/jobs/psychiatry/durham/ | nejmcareercenter | durham
+- [ ] https://www.healthecareers.com/job/psychiatrist-inpatient-and-outpatient/13119566 | healthecareers | 13119566
+- [ ] https://jobs.practicelink.com/jobs/clinical_psych_mental_health_counseling-alpharetta-georgia.html | jobs | clinical psych mental health counseling alpharetta georgia.html
+- [ ] https://www.practicematch.com/physicians/job-details.cfm/1112145/psychiatry/new-york/troy/st.-peter's-health-partners-ma-samaritan-hospital/ | practicematch | st. peter's health partners ma samaritan hospital
+- [ ] https://www.medicaleconomics.com/view/hrsa-projects-a-208040-physician-shortage-by-2039 | medicaleconomics | hrsa projects a 208040 physician shortage by 2039
+- [ ] https://www.medicaleconomics.com/view/physician-author-takes-on-physician-moral-injury | medicaleconomics | physician author takes on physician moral injury
+- [ ] https://careers.georgia.gov/postdoctoral-fellow-2027-2028 | careers | postdoctoral fellow 2027 2028
+- [ ] https://www.usajobs.gov/job/854317500 | usajobs | 854317500
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.monster.com/jobs/browse/l-augusta-ga | monster | l augusta ga
+- [ ] https://www.medizinerkarriere.de/stellenangebote-arzt/Psychiatrie%20und%20Psychotherapie.html | medizinerkarriere | Psychiatrie%20und%20Psychotherapie.html
+- [ ] https://www.medizinerkarriere.de/arzt-jobs/Bundesland/K%C3%B6ln-Psychiatrie%20und%20Psychotherapie.html | medizinerkarriere | K%C3%B6ln Psychiatrie%20und%20Psychotherapie.html
+- [ ] https://www.kimeta.de/stellenangebot/srh-klinikum-karlsbad-langensteinbach/oberarzt-psychiatrie-w-m-d/949901526.html | kimeta | 949901526.html
+- [ ] https://www.stellenanzeigen.de/jobs/giessen/?_s_ref=1872546485400169206 | stellenanzeigen | giessen
+- [ ] https://karriere.vivantes.de/unsere-berufe/33068/assistenzarzt--assistenzaerztin-in-weiterbildung--psychiatrie-und-psychotherapie-mwd | karriere | assistenzarzt  assistenzaerztin in weiterbildung  psychiatrie und psychotherapie mwd
+- [ ] https://www.klinikum.uni-heidelberg.de/department-fuer-psychosoziale-medizin-praevention-und-familiengesundheit/klinik-fuer-psychiatrie-und-psychotherapie/ueber-uns/jobs-karriere/ | klinikum | jobs karriere
+- [ ] https://www.medi-karriere.de/job/leitenden-oberarzt-m-w-d-psychiatrie-und-psychotherapie-attraktive-willkommenspraemie-20/ | medi-karriere | leitenden oberarzt m w d psychiatrie und psychotherapie attraktive willkommenspraemie 20
+- [ ] https://www.medi-karriere.de/job/facharzt-m-w-d-innere-medizin-facharzt-m-w-d-allgemeinmedizin-familienfreundliche-rahmenbedingungen-30/ | medi-karriere | facharzt m w d innere medizin facharzt m w d allgemeinmedizin familienfreundliche rahmenbedingungen 30
+- [ ] https://medwing.com/jobs/de-de/facility/780e48ed-5f6d-4573-a132-7eda45a333ba | medwing | 780e48ed 5f6d 4573 a132 7eda45a333ba
+- [ ] https://medwing.com/jobs/en/job/3780e72f-033c-4191-a790-68eb086d57c3 | medwing | 3780e72f 033c 4191 a790 68eb086d57c3
+
 - [ ] https://www.glassdoor.com/Job/atlanta-healthcare-management-jobs-SRCH_IL.0,7_IC1155583_KO8,29.htm | glassdoor | atlanta healthcare management jobs SRCH IL.0,7 IC1155583 KO8,29.htm
 - [ ] https://www.linkedin.com/jobs/psychiatrist-jobs-honolulu-hi | Unknown | GA — LinkedIn Psychiatry
 - [ ] https://dewiki.de/Lexikon/Facharzt_f%C3%BCr_Psychiatrie_und_Psychotherapie | dewiki | Facharzt f%C3%BCr Psychiatrie und Psychotherapie
