@@ -5519,6 +5519,22 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "mxj04po2msfc",
+      "addedAt": "2026-12-11T13:08:24.434Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/idt/48492726-4170-487d-a6a7-8d8be8eb6ace",
+      "company": "idt",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null

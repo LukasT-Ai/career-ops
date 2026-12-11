@@ -2,6 +2,40 @@
 
 ## Pendientes
 
+- [ ] https://www.attunedpsychiatry.com/ | attunedpsychiatry | GA — Behavioral Health Physician
+- [ ] https://www.linkedin.com/jobs/psychiatric-technician-jobs-california | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/oberarzt-oberaerztin-m-w-d-fuer-psychiatrie-und-psychotherapie-aerztliche-leitung-des-2026 | aerztestellen | oberarzt oberaerztin m w d fuer psychiatrie und psychotherapie aerztliche leitung des 2026
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-fachaerztin-m-w-d-fuer-psychiatrie-und-psychotherapie-379319-1a-1 | aerztestellen | facharzt fachaerztin m w d fuer psychiatrie und psychotherapie 379319 1a 1
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/fachaerztin-facharzt-w-m-d-fuer-psychiatrie-und-psychotherapie-378947-1a-1 | aerztestellen | fachaerztin facharzt w m d fuer psychiatrie und psychotherapie 378947 1a 1
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-fachaerztin-m-w-d-fuer-psychiatrie-und-psychotherapie-2024-345 | aerztestellen | facharzt fachaerztin m w d fuer psychiatrie und psychotherapie 2024 345
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-psychiatrie-und-psychotherapie-m-w-d-klinik-fuer-forensische-psychiatrie-und | aerztestellen | facharzt psychiatrie und psychotherapie m w d klinik fuer forensische psychiatrie und
+- [ ] https://www.olaelectric.com/network-partner | olaelectric | network partner
+- [ ] https://in.linkedin.com/in/rahul-dewangan-204966174 | in | rahul dewangan 204966174
+- [ ] https://in.linkedin.com/company/olaelectric | in | olaelectric
+- [ ] https://www.ola.foundation/ | ola | DE — Marburger Bund Stellenbörse
+- [ ] https://www.linkedin.com/company/olacabs-com | linkedin | olacabs com
+- [ ] https://ng.linkedin.com/in/ola-o-adebowale-17b3a34 | ng | ola o adebowale 17b3a34
+- [ ] https://www.clay.com/dossier/ola-executives | clay | ola executives
+- [ ] https://jobs.kliniken.de/jobs-stellenanzeige/leitender-oberarzt-psychiatrie-psychotherapie-94499-job.html | jobs | leitender oberarzt psychiatrie psychotherapie 94499 job.html
+- [ ] https://jobs.kliniken.de/jobs-stellenanzeige/oberarztin-psychiatrie-psychotherapie-psychosomatische-medizin-psychotherapie-94414-job.html | jobs | oberarztin psychiatrie psychotherapie psychosomatische medizin psychotherapie 94414 job.html
+- [ ] https://jobs.kliniken.de/jobs-stellenanzeige/oberarzt-kinder-jugendpsychiatrie-94497-job.html | jobs | oberarzt kinder jugendpsychiatrie 94497 job.html
+- [ ] https://ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008552 | ris | GeltendeFassung.wxe
+- [ ] https://www.boep.or.at/download/57e3cbefe08cfc0937000012/Psychologengesetz_2013-Fassung_vom_22.09.2016.pdf | boep | Psychologengesetz 2013 Fassung vom 22.09.2016.pdf
+- [ ] https://www.nejmcareercenter.org/job/1059423/inpatient-psychiatrist/?TrackID=1 | nejmcareercenter | inpatient psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1060056/physician-psychiatrist/?TrackID=1 | nejmcareercenter | physician psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1059673/adult-psychiatrist/?TrackID=1 | nejmcareercenter | adult psychiatrist
+- [ ] https://www.medicaleconomics.com/view/a-practicing-psychiatrist-collects-his-nobel-flu-and-covid-climb-together-surgical-ketamine-doesn-t-prevent-chronic-pain-morning-medical-update | medicaleconomics | a practicing psychiatrist collects his nobel flu and covid climb together surgical ketamine doesn t prevent chronic pain morning medical update
+- [ ] https://jobs.chronicle.com/jobs/faculty-positions/austin/ | jobs | austin
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.medi-jobs.de/0/63425/ | medi-jobs | 63425
+- [ ] https://www.medizinerkarriere.de/job-detail/stellenangebote/Assistenzarzt-Innere-Medizin-Berlin/jid/74745.html | medizinerkarriere | 74745.html
+- [ ] https://www.jobware.de/jobs--fuer-organisatorisch--in-meiningen?l=Meiningen+&r=25 | jobware | jobs  fuer organisatorisch  in meiningen
+- [ ] https://www.asklepios.com/goettingen | asklepios | goettingen
+- [ ] https://www.vivantes.de/gesundheitsnetzwerk/krankenhaeuser/klinikum-am-urban/fachbereiche/psychiatrie-psychotherapie-psychosomatik/ | vivantes | psychiatrie psychotherapie psychosomatik
+- [ ] https://www.dgppn.de/die-dgppn/referate/familie.html | dgppn | familie.html
+- [ ] https://www.medi-karriere.de/job/stellenanzeige-oberarzt-%C3%A4rztin-46045_oberhausen-psychiatrie_ss_psychotherapie-d2fef1a79786acbac950e91c0e83bf63/ | medi-karriere | stellenanzeige oberarzt %C3%A4rztin 46045 oberhausen psychiatrie ss psychotherapie d2fef1a79786acbac950e91c0e83bf63
+- [ ] https://medwing.com/jobs/de-de/job/e7f01fdb-ed58-41e1-a656-87428859e391 | medwing | e7f01fdb ed58 41e1 a656 87428859e391
+
 - [ ] https://www.psychologytoday.com/us/psychiatrists/ga/atlanta?category=bluecross-and-blueshield | psychologytoday | atlanta
 - [ ] https://www.avantpsychiatry.com/about-us | avantpsychiatry | about us
 - [ ] https://insightfulpsychiatry.com/psychiatrist-in-california/ | insightfulpsychiatry | psychiatrist in california

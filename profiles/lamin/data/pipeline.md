@@ -2,6 +2,47 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/viewjob?jk=0651dcdf041cf14e | indeed | viewjob
+- [ ] https://www.ziprecruiter.com/c/AT&T/Job/B2B-Sales-Development-Program-Eastern-Region/-in-Atlanta,GA?jid=429ce198220177c7 | ziprecruiter |  in Atlanta,GA
+- [ ] https://ats.rippling.com/commandlink/jobs/0e87a2d5-5ff4-4ad1-b67e-4154cfc727f8 | ats | 0e87a2d5 5ff4 4ad1 b67e 4154cfc727f8
+- [ ] https://commandlink.com/company/careers/channel-manager-0e87a2d5 | commandlink | channel manager 0e87a2d5
+- [ ] https://www.simplyhired.com/job/To2im949n8aRDPMkE6hv_sFw3lDtJ6i_Dx59BUikTfHL0HAQ7Tdoaw | simplyhired | To2im949n8aRDPMkE6hv sFw3lDtJ6i Dx59BUikTfHL0HAQ7Tdoaw
+- [ ] https://relomote.com/jobs/channel-manager-194993620 | relomote | channel manager 194993620
+- [ ] https://www.ziprecruiter.com/Jobs/Senior-Solutions-Architect/-in-Atlanta,GA | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.theladders.com/jobs/data-solutions-engineer-jobs,atlanta-ga | theladders | data solutions engineer jobs,atlanta ga
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://www.vrm-jobs.de/jobs/key-account | vrm-jobs | key account
+- [ ] https://de.jooble.org/jdp/-1536554598451414321/Key-Account-Manager-Telekommunikation-(m/w/d)-+-Indirekter-Vertrieb-im-Innendienst-Berlin | de | d) + Indirekter Vertrieb im Innendienst Berlin
+- [ ] https://www.xing.com/jobs/t-key-account-manager-telekommunikation-(m-w) | xing | t key account manager telekommunikation (m w)
+- [ ] https://welovesalt.com/jobs/enterprise-account-executive-germany-712068 | welovesalt | enterprise account executive germany 712068
+- [ ] https://www.stepstone.de/jobs/account-manager/in-n%C3%BCrnberg | stepstone | in n%C3%BCrnberg
+- [ ] https://www.sase-experts.com/ | sase-experts | Remote — SD-WAN / SASE Sales
+- [ ] https://himalayas.app/companies/ringcentral/jobs/enterprise-contact-center-account-executive | himalayas | enterprise contact center account executive
+- [ ] https://www.virtualvocations.com/job/contact-center-account-executive-2906850-i.html | virtualvocations | contact center account executive 2906850 i.html
+- [ ] https://jobs.ashbyhq.com/true-talent-solutions-partners/b5db2ec1-56f9-4026-b529-a62adb49567e | jobs | b5db2ec1 56f9 4026 b529 a62adb49567e
+- [ ] https://jobs.ashbyhq.com/cohere/675d8ff0-f43d-46b1-8494-4387f7fbe193 | jobs | 675d8ff0 f43d 46b1 8494 4387f7fbe193
+- [ ] https://jobs.ashbyhq.com/kong/fded1d2c-a967-4359-bbd2-94f4de21cd3f | jobs | fded1d2c a967 4359 bbd2 94f4de21cd3f
+- [ ] https://jobs.lever.co/idt/48492726-4170-487d-a6a7-8d8be8eb6ace | idt | Lever — Telecom
+- [ ] https://www.estatesales.net/MA/Malden/02148 | estatesales | 02148
+- [ ] https://www.nordstromrack.com/clearance?msockid=27cc545859436da71ad84c7458c36cc1 | nordstromrack | clearance
+- [ ] https://estatesales.org/estate-sales/ma/malden | estatesales | malden
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/id2kvcf3k3f9/enterprise-account-executive-role-at-contra-senior | community | enterprise account executive role at contra senior
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/msg_Hjx37gIuzDVe/account-executive-role-at-peec-ai-for-emea-sales-e | community | account executive role at peec ai for emea sales e
+- [ ] https://www.ziprecruiter.com/c/Vatic-Outsourcing/Job/Managed-Services-Specialist-Telecom-Expense-Management/-in-Atlanta,GA?jid=272b5d4c5a0481dd | ziprecruiter |  in Atlanta,GA
+- [ ] https://builtin.com/company/ringcentral/offices | builtin | offices
+- [ ] https://weworkremotely.com/remote-jobs/valsoft-corporation-sales-development-representative | weworkremotely | valsoft corporation sales development representative
+- [ ] https://www.stellenanzeigen.de/stellenangebote/freising/it-vertrieb/ | stellenanzeigen | it vertrieb
+- [ ] https://www.jobware.de/job/berufseinsteiger-direktvertrieb-m-w-d-064240865 | jobware | berufseinsteiger direktvertrieb m w d 064240865
+- [ ] https://www.jobware.de/job/account-manager-online-distribution.2022520805.html | jobware | account manager online distribution.2022520805.html
+- [ ] https://www.monster.de/stellenangebot/account-manager-m-w-d-iaa-mobility-m%C3%BCnchen-02--708239e1-b1e4-443d-a1c5-085013b92f23 | monster | account manager m w d iaa mobility m%C3%BCnchen 02  708239e1 b1e4 443d a1c5 085013b92f23
+- [ ] https://stellenangebot.monster.de/senior-account-manager-m-w-d-karlsruhe-baden-württemberg-de-sovendus-gmbh/08aeb210-f28d-4378-a116-6832cae042de | stellenangebot | 08aeb210 f28d 4378 a116 6832cae042de
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1193319127-S | arbeitsagentur | 10000 1193319127 S
+- [ ] https://jobs.karriere.de/stellenanzeigen-arbeitgeber--FTI-Touristik-GmbH--111264.html | jobs | stellenanzeigen arbeitgeber  FTI Touristik GmbH  111264.html
+- [ ] https://en.it-jobs.de/it-solution-manager/ | en | it solution manager
+- [ ] https://en.it-jobs.de/it-program-manager/ | en | it program manager
+- [ ] https://germantechjobs.de/job_feed.xml | germantechjobs | job feed.xml
+- [ ] https://germantechjobs.de/events/Berlin-Expert-Days-2026-Berlin | germantechjobs | Berlin Expert Days 2026 Berlin
+
 - [ ] https://www.jobleads.com/us/job/account-executive--atlanta--edae43ef6bf0fde7c48801d50e7da495a | jobleads | account executive  atlanta  edae43ef6bf0fde7c48801d50e7da495a
 - [ ] https://www.greenatlanta.com/telecom-services-in-atlanta/ | greenatlanta | telecom services in atlanta
 - [ ] https://www.linkedin.com/jobs/senior-solutions-consultant-jobs-atlanta-ga | Unknown | Atlanta — Solutions Consultant
