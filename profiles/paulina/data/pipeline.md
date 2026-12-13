@@ -2,6 +2,30 @@
 
 ## Pendientes
 
+- [ ] https://www.bezirkskliniken-mfr.de/karriere/aerztlicher-dienst/psychiatrie/ | bezirkskliniken-mfr | psychiatrie
+- [ ] https://www.afp-erfurt.de/ausbildung/aerzte/fachaerztin-facharzt-fuer-psychiatrie-und-psychotherapie.html | afp-erfurt | fachaerztin facharzt fuer psychiatrie und psychotherapie.html
+- [ ] https://en.wikipedia.org/wiki/Cree_Lake | en | Cree Lake
+- [ ] https://mapcarta.com/24209952 | mapcarta | 24209952
+- [ ] https://teaching.usask.ca/indigenoussk/import/cree_lake.php | teaching | cree lake.php
+- [ ] https://www.creelakelodge.com/about | creelakelodge | about
+- [ ] https://thecanadianencyclopedia.ca/en/article/cree-lake | thecanadianencyclopedia | cree lake
+- [ ] https://sasklakes.ca/cree-lake/ | sasklakes | cree lake
+- [ ] https://en.wikipedia.org/wiki/Cree_Lake_192G | en | Cree Lake 192G
+- [ ] https://iaglr.org/lakes/profile/cree/ | iaglr | cree
+- [ ] https://www.traveldojo.com/cree-lake/ | traveldojo | cree lake
+- [ ] https://www.creelakelodge.com/ | creelakelodge | DE — Marburger Bund Stellenbörse
+- [ ] https://jobs.kliniken.de/jobs-stellenanzeige/oberarzt-forensische-psychiatrie-94474-job.html | jobs | oberarzt forensische psychiatrie 94474 job.html
+- [ ] https://jobs.kliniken.de/jobs/arzt?loc=Rhumspringe | jobs | arzt
+- [ ] https://www.nejmcareercenter.org/jobs/psychiatry/north-america/locum-tenens/ | nejmcareercenter | locum tenens
+- [ ] https://www.nejmcareercenter.org/job/1061018/physician-psychiatrist/?TrackID=1 | nejmcareercenter | physician psychiatrist
+- [ ] https://www.nejmcareercenter.org/jobs/psychiatry/california/locum-tenens/ | nejmcareercenter | locum tenens
+- [ ] https://careers.insidehighered.com/jobs/baltimore/employer/10/ | careers | 10
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.monster.com/job-openings/adult-psychiatry-inpatient-only-7on-7off-schedule-in-savannah-ga-savannah-ga--113db6c6-57f0-4edc-9500-d4b96053948c | monster | adult psychiatry inpatient only 7on 7off schedule in savannah ga savannah ga  113db6c6 57f0 4edc 9500 d4b96053948c
+- [ ] https://www.klinikum.uni-heidelberg.de/personen/msc-maren-schick-2789/ | klinikum | msc maren schick 2789
+- [ ] https://www.medi-karriere.de/therapie-jobs/rheinland-pfalz/ | medi-karriere | rheinland pfalz
+- [ ] https://medwing.com/jobs/de-de/facility/d7dfa0af-759e-472e-8e0e-de9bb05832b4 | medwing | d7dfa0af 759e 472e 8e0e de9bb05832b4
+
 - [ ] https://www.attunedpsychiatry.com/ | attunedpsychiatry | GA — Behavioral Health Physician
 - [ ] https://www.linkedin.com/jobs/psychiatric-technician-jobs-california | Unknown | CA — LinkedIn Psychiatry
 - [ ] https://aerztestellen.aerzteblatt.de/de/stelle/oberarzt-oberaerztin-m-w-d-fuer-psychiatrie-und-psychotherapie-aerztliche-leitung-des-2026 | aerztestellen | oberarzt oberaerztin m w d fuer psychiatrie und psychotherapie aerztliche leitung des 2026

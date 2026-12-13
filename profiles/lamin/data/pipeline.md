@@ -2,6 +2,28 @@
 
 ## Pendientes
 
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://freehire.me/jobs/key-account-manager-m-w-d-nts-netzwerk-telekom-service-ag-pc2i2bh2 | freehire | key account manager m w d nts netzwerk telekom service ag pc2i2bh2
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://www.stepstone.de/stellenangebote--Key-Account-Manager-Vertrieb-m-w-d-in-Stuttgart-Stuttgart-SOLCOM-GmbH--14853766-inline.html | stepstone | stellenangebote  Key Account Manager Vertrieb m w d in Stuttgart Stuttgart SOLCOM GmbH  14853766 inline.html
+- [ ] https://www.remote-work.app/job/ttec-digital-sales-executive-uk-ccaas-solutions-remote | remote-work | ttec digital sales executive uk ccaas solutions remote
+- [ ] https://jobs.ashbyhq.com/replit | jobs | replit
+- [ ] https://jobs.ashbyhq.com/airops | jobs | airops
+- [ ] https://jobs.ashbyhq.com/matia/1493f508-6e33-40da-87b4-ff8bbf394636 | jobs | 1493f508 6e33 40da 87b4 ff8bbf394636
+- [ ] https://login.yahoo.com/ | login | Telecom Careers
+- [ ] https://www.nordstromrack.com/clearance?msockid=16635488f90760d1046e4ca6f82f61c4 | nordstromrack | clearance
+- [ ] https://www.ziprecruiter.com/Jobs/Remote-Communications/--in-Georgia | ziprecruiter |   in Georgia
+- [ ] https://builtin.com/job/business-account-manager/13217494 | builtin | 13217494
+- [ ] https://builtin.com/job/business-account-manager/11952802 | builtin | 11952802
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44474867-930-S | arbeitsagentur | 15086 44474867 930 S
+- [ ] https://www.yourfirm.de/stellenangebote/berater-in/bergisches-land/?page=4&jobId=JIM-282531 | yourfirm | bergisches land
+- [ ] https://techjourney.it-jobs.de/en/it-occupations/it-service-manager/ | techjourney | it service manager
+- [ ] https://jobs.golem.de/it/jobs/solution-specialist | jobs | solution specialist
+- [ ] https://germantechjobs.de/en/jobs/Mobile/all | germantechjobs | all
+- [ ] https://germantechjobs.de/en/companies | germantechjobs | companies
+- [ ] https://germantechjobs.de/for-students | germantechjobs | for students
+- [ ] https://germantechjobs.de/jobs/Ruby/all | germantechjobs | all
+
 - [ ] https://www.indeed.com/viewjob?jk=0651dcdf041cf14e | indeed | viewjob
 - [ ] https://www.ziprecruiter.com/c/AT&T/Job/B2B-Sales-Development-Program-Eastern-Region/-in-Atlanta,GA?jid=429ce198220177c7 | ziprecruiter |  in Atlanta,GA
 - [ ] https://ats.rippling.com/commandlink/jobs/0e87a2d5-5ff4-4ad1-b67e-4154cfc727f8 | ats | 0e87a2d5 5ff4 4ad1 b67e 4154cfc727f8
