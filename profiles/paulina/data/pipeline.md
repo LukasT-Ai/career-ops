@@ -2,6 +2,38 @@
 
 ## Pendientes
 
+- [ ] https://valorbh.com/therapy/medication-management/ | valorbh | medication management
+- [ ] https://www.zocdoc.com/practice/california/psychiatrists | zocdoc | psychiatrists
+- [ ] https://doctor.webmd.com/providers/specialty/psychiatry/california/san-francisco | doctor | san francisco
+- [ ] https://jobs.gesundheitsberufe.de/job/oberarzt-oberaerztin-psychiatrie/ | jobs | oberarzt oberaerztin psychiatrie
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-fachaerztin-psychiatrie-m-w-d-380570-1a-1 | aerztestellen | facharzt fachaerztin psychiatrie m w d 380570 1a 1
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-w-m-d-im-fachgebiet-psychiatrie-psychotherapie-380358-1a-1 | aerztestellen | facharzt w m d im fachgebiet psychiatrie psychotherapie 380358 1a 1
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/fachaerztinnen-und-aerzte-fuer-psychiatrie-und-psychotherapie-w-m-d-372181-1a-2 | aerztestellen | fachaerztinnen und aerzte fuer psychiatrie und psychotherapie w m d 372181 1a 2
+- [ ] https://www.praktischarzt.de/aerztestellen/psychosomatik/?hideheaderfooter=1&partner=virchowbund.de/5/ | praktischarzt | psychosomatik
+- [ ] https://calbears.com/ | calbears | DE — Marburger Bund Stellenbörse
+- [ ] https://en.wikipedia.org/wiki/California_Golden_Bears | en | California Golden Bears
+- [ ] https://en.wikipedia.org/wiki/California_Golden_Bears_football | en | California Golden Bears football
+- [ ] https://calbears.com/sports/football | calbears | football
+- [ ] https://www.espn.com/mens-college-basketball/team/_/id/25/california-golden-bears | espn | california golden bears
+- [ ] https://www.si.com/college/cal | si | cal
+- [ ] https://www.on3.com/sites/golden-bear-report/ | on3 | golden bear report
+- [ ] https://www.stepstone.de/jobs/facharzt-psychiatrie/in-osnabr%C3%BCck | stepstone | in osnabr%C3%BCck
+- [ ] https://de.indeed.com/viewjob?jk=00948bc2d4b02e78 | de | viewjob
+- [ ] https://www.kliniken.de/fachabteilung/allgemeine-psychiatrietagesklinik-fuer-teilstationaere-pflegesaetze-guetzkower-landstrasse-173096F.html | kliniken | allgemeine psychiatrietagesklinik fuer teilstationaere pflegesaetze guetzkower landstrasse 173096F.html
+- [ ] https://samhsa.gov/workforce | samhsa | workforce
+- [ ] https://www.nejmcareercenter.org/job/1061316/physician-psychiatry/?TrackID=1 | nejmcareercenter | physician psychiatry
+- [ ] https://www.nejmcareercenter.org/job/1061179/physician-psychiatrist/?TrackID=1 | nejmcareercenter | physician psychiatrist
+- [ ] https://www.practicematch.com/physicians/jobs/psychiatry/geriatric | practicematch | geriatric
+- [ ] https://www.medicaleconomics.com/view/psychiatrist-chooses-doctor-patient-relationships | medicaleconomics | psychiatrist chooses doctor patient relationships
+- [ ] https://jobs.chronicle.com/jobs/faculty-positions/294/ | jobs | 294
+- [ ] https://www.usajobs.gov/job/889636900 | usajobs | 889636900
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.ziprecruiter.com/Jobs/Per-Diem-Pmhnp-Telehealth/--in-Georgia | ziprecruiter |   in Georgia
+- [ ] https://www.ziprecruiter.com/Jobs/Freelance-Mental-Health-Writing-Virtual/--in-Georgia | ziprecruiter |   in Georgia
+- [ ] https://www.medi-jobs.de/1299/18/ | medi-jobs | 18
+- [ ] https://www.dgppn.de/_Resources/Persistent/65f8cf1a49248bb1fa144ed6381de80a90954ca0/2026-12-14bochum.pdf | dgppn | 2026 12 14bochum.pdf
+- [ ] https://www.medi-karriere.de/psychologie-jobs/?hideheaderfooter=1&partner=bvf.de/101/ | medi-karriere | psychologie jobs
+
 - [ ] https://www.bezirkskliniken-mfr.de/karriere/aerztlicher-dienst/psychiatrie/ | bezirkskliniken-mfr | psychiatrie
 - [ ] https://www.afp-erfurt.de/ausbildung/aerzte/fachaerztin-facharzt-fuer-psychiatrie-und-psychotherapie.html | afp-erfurt | fachaerztin facharzt fuer psychiatrie und psychotherapie.html
 - [ ] https://en.wikipedia.org/wiki/Cree_Lake | en | Cree Lake

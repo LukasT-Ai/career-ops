@@ -2,6 +2,64 @@
 
 ## Pendientes
 
+- [ ] https://freehire.me/jobs/senior-key-account-manager-m-f-d-fokus-telko-kunden-evoila-holding-gmbh-we-get-it-done-6qwc34fs | freehire | senior key account manager m f d fokus telko kunden evoila holding gmbh we get it done 6qwc34fs
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://www.techmode.com/careers/ | techmode | careers
+- [ ] https://jobs.ashbyhq.com/Redis/ace8ec20-9c18-4b3b-8d74-8ae17abfe9f4 | jobs | ace8ec20 9c18 4b3b 8d74 8ae17abfe9f4
+- [ ] https://jobs.ashbyhq.com/lucidlink/9858a1a0-8c9f-460f-a75f-65f45075f3b5 | jobs | 9858a1a0 8c9f 460f a75f 65f45075f3b5
+- [ ] https://accounts.google.com/login?service=mail | accounts | login
+- [ ] https://daihatsungalam.com/ | daihatsungalam | CTIA Jobs
+- [ ] https://daihatsungalam.com/galery-serah-terima/ | daihatsungalam | galery serah terima
+- [ ] https://daihatsungalam.com/model/ayla/ | daihatsungalam | ayla
+- [ ] https://daihatsungalam.com/model/sirion/ | daihatsungalam | sirion
+- [ ] https://daihatsungalam.com/model/rocky/ | daihatsungalam | rocky
+- [ ] https://daihatsungalam.com/simulasi-kredit/ | daihatsungalam | simulasi kredit
+- [ ] https://daihatsungalam.com/model/terios/ | daihatsungalam | terios
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/msg_0qwuslpPoDsU/account-executive-job-opening-at-inevent-remote-sa | community | account executive job opening at inevent remote sa
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/msg_5MSlF5CeW5xF/enterprise-account-executive-job-opening-at-semrus | community | enterprise account executive job opening at semrus
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/msg_9GvzQK1LAIos/enterprise-account-executive-role-at-outsetai-ai-p | community | enterprise account executive role at outsetai ai p
+- [ ] https://builtin.com/job/business-account-manager/12335168 | builtin | 12335168
+- [ ] https://builtin.com/job/business-account-manager/13217495 | builtin | 13217495
+- [ ] https://builtin.com/company/wildix/jobs | builtin | jobs
+- [ ] https://angel.co/company/masonamerica/jobs/989918-account-executive | angel | 989918 account executive
+- [ ] https://angel.co/company/airtable/jobs/1238679-account-executive-strategic-accounts | angel | 1238679 account executive strategic accounts
+- [ ] https://angel.co/company/qawolf/jobs/1687660-account-executive | angel | 1687660 account executive
+- [ ] https://www.ycombinator.com/jobs/role/all/1000 | ycombinator | 1000
+- [ ] https://www.stellenanzeigen.de/der-it-bereich-vielseitig-und-innovativ-sde16866/ | stellenanzeigen | der it bereich vielseitig und innovativ sde16866
+- [ ] https://www.stellenanzeigen.de/jobs/digital-product-manager/deutschland/ | stellenanzeigen | deutschland
+- [ ] https://www.jobware.de/job/account-manager-vertriebsmitarbeiter-m-w-d-im-aussendienst-062565407?jw_chl_seg=kt_convigo_mlt | jobware | account manager vertriebsmitarbeiter m w d im aussendienst 062565407
+- [ ] https://www.jobware.de/jobsearch/embed/job/4135/578/42578/337/063747337/063747338/index.html | jobware | index.html
+- [ ] https://www.jobware.de/jobs--fuer-vertrieb-manager?q=Vertrieb_manager | jobware | jobs  fuer vertrieb manager
+- [ ] https://recruiting.gruenderszene.de/jobs/100043220-sales-manager-bayern-m-w-d-bei-qualitrain-gmbh | recruiting | 100043220 sales manager bayern m w d bei qualitrain gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/55450426-sales-manager-in-m-w-d-saas-bei-moin-ai-by-knowhere | recruiting | 55450426 sales manager in m w d saas bei moin ai by knowhere
+- [ ] https://recruiting.gruenderszene.de/jobs/52398133-executive-sales-manager-m-w-d-im-partner-impact-team-bei-motius-gmbh | recruiting | 52398133 executive sales manager m w d im partner impact team bei motius gmbh
+- [ ] https://recruiting.gruenderszene.de/jobs/61426566-b2b-partner-account-manager-m-w-d-bei-zolar | recruiting | 61426566 b2b partner account manager m w d bei zolar
+- [ ] https://recruiting.gruenderszene.de/jobs/52132253-sales-manager-m-w-d-bei-marta | recruiting | 52132253 sales manager m w d bei marta
+- [ ] https://recruiting.gruenderszene.de/jobs/58797707-sales-manager-m-w-d-strategische-partnerschaften-business-development-bei-stackfuel-gmbh | recruiting | 58797707 sales manager m w d strategische partnerschaften business development bei stackfuel gmbh
+- [ ] https://jobs.karriere.de/stellenanzeigen-arbeitgeber--ALSO-Deutschland-GmbH--65745.html | jobs | stellenanzeigen arbeitgeber  ALSO Deutschland GmbH  65745.html
+- [ ] https://www.salesjob.de/jobs/vertrieb-jobs-plauen/ | salesjob | vertrieb jobs plauen
+- [ ] https://en.it-jobs.de/mes-application-manager/ | en | mes application manager
+- [ ] https://it-jobs.de/specialistin-sales-development-and-omnichannel-management-in-kassel_ers-MTAwMDAtMTIwMjQwNDg0NC1TIDE/ | it-jobs | specialistin sales development and omnichannel management in kassel ers MTAwMDAtMTIwMjQwNDg0NC1TIDE
+- [ ] https://t3n.de/jobs/job/tradedoubler-gmbh/team-lead-affiliate-account-management-w-m-d/ | t3n | team lead affiliate account management w m d
+- [ ] https://t3n.de/jobs/kategorie/marketing | t3n | marketing
+- [ ] https://t3n.de/jobs/job/staples-deutschland-gmbh-co-kg/e-commerce-manager-m-w-d-online-shops-marktplaetze/ | t3n | e commerce manager m w d online shops marktplaetze
+- [ ] https://t3n.de/jobs/job/boltze-ideen-deutschland-gmbh-amp-co-kg/controller-fuer-den-vertrieb-m-w-d/ | t3n | controller fuer den vertrieb m w d
+- [ ] https://t3n.de/jobs/job/cosmosdirekt-lebensversicherungs-ag/senior-digital-customer-experience-manager-m-w-d/ | t3n | senior digital customer experience manager m w d
+- [ ] https://t3n.de/jobs/job/epay-a-euronet-worldwide-company/software-delivery-manager-product-delivery-manager-m-f-x/ | t3n | software delivery manager product delivery manager m f x
+- [ ] https://t3n.de/jobs/job/berlin-recycling-gmbh/mitarbeiter-digitaler-vertrieb-und-marketing-m-w-d/ | t3n | mitarbeiter digitaler vertrieb und marketing m w d
+- [ ] https://t3n.de/jobs/job/virtualq-gmbh/senior-produktmarketing-manager-w-m-d/ | t3n | senior produktmarketing manager w m d
+- [ ] https://t3n.de/jobs/job/voi-technology/head-of-corporate-communications-m-f-d/ | t3n | head of corporate communications m f d
+- [ ] https://t3n.de/jobs/job/hark-gmbh-co-kg-kamin-und-kachelofenbau/database-administrator-stammdaten-management-m-w-d/ | t3n | database administrator stammdaten management m w d
+- [ ] https://t3n.de/jobs/job/aws-emea-sarl-germany-branch/sr-trade-manager-emea-global-trade-and-product-compliance/2/ | t3n | 2
+- [ ] https://t3n.de/jobs/skills/crm/ | t3n | crm
+- [ ] https://t3n.de/jobs/job/versacommerce-entwicklungs-und-betriebsgesellschaft-mbh/kundenservice-beratung-betreuung-und-support-m-w-d/ | t3n | kundenservice beratung betreuung und support m w d
+- [ ] https://t3n.de/jobs/yeebase.t3njobs/index/showiframe/?%40subpackage=&job%5B__identity%5D=a8fb2833-0931-46e1-b994-e158329771f7 | t3n | showiframe
+- [ ] https://t3n.de/jobs/job/ways-gmbh/marketing-manager-in-m-w-d-expert-in-fuer-creative-conception-brand-building/ | t3n | marketing manager in m w d expert in fuer creative conception brand building
+- [ ] https://germantechjobs.de/en/jobs/Cloud/all | germantechjobs | all
+- [ ] https://germantechjobs.de/en/jobs/all/Frankfurt | germantechjobs | Frankfurt
+- [ ] https://germantechjobs.de/en/jobs/Security/Munich | germantechjobs | Munich
+- [ ] https://germantechjobs.de/jobs/Web/Munich | germantechjobs | Munich
+
 - [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
 - [ ] https://freehire.me/jobs/key-account-manager-m-w-d-nts-netzwerk-telekom-service-ag-pc2i2bh2 | freehire | key account manager m w d nts netzwerk telekom service ag pc2i2bh2
 - [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
