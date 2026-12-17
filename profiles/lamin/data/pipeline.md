@@ -2,6 +2,49 @@
 
 ## Pendientes
 
+- [ ] https://itggroup.com/locations/atlanta-georgia.html | itggroup | atlanta georgia.html
+- [ ] https://www.databricks.com/company/careers/field-engineering---fe-direct-enterprise/solutions-architect---telco-8880391002 | databricks | solutions architect   telco 8880391002
+- [ ] https://www.linkedin.com/jobs/view/enterprise-solution-sales-executive-cloud-atlanta-ga-at-burrell-associates-executive-search-2808513830 | burrell associates executive search | enterprise solution sales executive cloud atlanta ga
+- [ ] https://www.linkedin.com/jobs/view/business-account-executive-3-smb-direct-sales-outside-sales-bi-lingual-korean-speaking-at-comcast-3578855596 | comcast | business account executive 3 smb direct sales outside sales bi lingual korean speaking
+- [ ] https://www.linkedin.com/jobs/vp-sales-jobs-atlanta-ga | Unknown | Atlanta — LinkedIn Telecom
+- [ ] https://www.linkedin.com/jobs/view/major-account-executive-smb-sales-atlanta-ga-at-t-mobile-3279493111 | t mobile | major account executive smb sales atlanta ga
+- [ ] https://freehire.me/jobs/key-account-manager-m-w-d-telekommunikation-hyrup-gmbh-j6jrl3qb | freehire | key account manager m w d telekommunikation hyrup gmbh j6jrl3qb
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://netify.co.uk/sase/best/sd-wan-sase-providers-for-professional-services/ | netify | sd wan sase providers for professional services
+- [ ] https://business.comcast.com/~/media/business_comcast_com/PDFs/SDN---SD-WAN/Masergy/Product-Sheet-Managed-SDWAN-with-Secure-Access-Service-Edge-SASE.pdf | business | Product Sheet Managed SDWAN with Secure Access Service Edge SASE.pdf
+- [ ] https://www.spectrum.com/business/enterprise/insights/resource-center/guides/help-safeguard-remote-workers-applications-and-data-with-sase | spectrum | help safeguard remote workers applications and data with sase
+- [ ] https://www.virtualvocations.com/job/commercial-account-executive-3388959-i.html | virtualvocations | commercial account executive 3388959 i.html
+- [ ] https://www.virtualvocations.com/q-remote-security-account-executive-jobs.html | virtualvocations | q remote security account executive jobs.html
+- [ ] https://jobs.ashbyhq.com/langchain | jobs | langchain
+- [ ] https://jobs.ashbyhq.com/modal/73fa75fd-1426-4f16-a582-4e3004c30449 | jobs | 73fa75fd 1426 4f16 a582 4e3004c30449
+- [ ] https://jobs.ashbyhq.com/litmus/98c338e6-20cb-499c-aab6-adff14c4b06b | jobs | 98c338e6 20cb 499c aab6 adff14c4b06b
+- [ ] https://jobs.lever.co/jobgether/17fc3459-8a28-4608-abf7-7748ea00fc11 | jobgether | Lever — Telecom
+- [ ] https://jobs.lever.co/zerotier/e1588b40-63cb-419d-ac09-c60eee5f6ce7 | zerotier | Lever — Telecom
+- [ ] https://www.deroyal.com/ | deroyal | CTIA Jobs
+- [ ] https://www.deroyal.com/branding/sales-summary | deroyal | sales summary
+- [ ] https://ecommerce.deroyal.com/login | ecommerce | login
+- [ ] https://sfdev.deroyal.com/docs/default-source/product-literature/0-2597-multidex-sales-sheet.pdf?sfvrsn=b0c3b2fb_17 | sfdev | 0 2597 multidex sales sheet.pdf
+- [ ] https://sfdev.deroyal.com/docs/default-source/web-branding/deroyal-corporate-overview/0-1690_deroyal_company_overview_2026.pdf?sfvrsn=151b2b20_93 | sfdev | 0 1690 deroyal company overview 2026.pdf
+- [ ] https://blog.deroyal.com/docs/default-source/web-branding/deroyal_timeline_2023.pdf?sfvrsn=7191f024_6 | blog | deroyal timeline 2023.pdf
+- [ ] https://sfstage.deroyal.com/docs/default-source/product-literature/streamway/c001072-032-sky'us'_en_us.pdf?sfvrsn=b87d1e22_3 | sfstage | c001072 032 sky'us' en us.pdf
+- [ ] https://www.repvue.com/sales-jobs/view/commercial-account-executive-west-3563f777-0712-497f-a8f2-2bf27c5dfc4a | repvue | commercial account executive west 3563f777 0712 497f a8f2 2bf27c5dfc4a
+- [ ] https://builtin.com/job/account-executive/9937312 | builtin | 9937312
+- [ ] https://angel.co/company/xceed/jobs | angel | jobs
+- [ ] https://www.ycombinator.com/jobs/role/sales-manager/americas | ycombinator | americas
+- [ ] https://www.ycombinator.com/jobs/role/sales-manager/greater-toronto-area | ycombinator | greater toronto area
+- [ ] https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1 | weworkremotely | c4media inc enterprise account executive 1
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44633379-1215-S | arbeitsagentur | 15086 44633379 1215 S
+- [ ] https://www.arbeitsagentur.de/jobsuche/jobdetail/12928-SQO5DOUJUWZF0LAT-S | arbeitsagentur | 12928 SQO5DOUJUWZF0LAT S
+- [ ] https://recruiting.gruenderszene.de/jobs/search/redaktion | recruiting | redaktion
+- [ ] https://www.yourfirm.de/jobs/arnsberg/account-manager/ | yourfirm | account manager
+- [ ] https://en.it-jobs.de/software-sales-manager/ | en | software sales manager
+- [ ] https://germantechjobs.de/jobs/all/Berlin | germantechjobs | Berlin
+- [ ] https://germantechjobs.de/jobs/Security/Augsburg | germantechjobs | Augsburg
+- [ ] https://germantechjobs.de/salaries/Product-Owner/Hamburg/all | germantechjobs | all
+- [ ] https://germantechjobs.de/events/Meeting-C-2026-Berlin | germantechjobs | Meeting C 2026 Berlin
+- [ ] https://germantechjobs.de/salaries/TYPO3/Dusseldorf/all | germantechjobs | all
+
 - [ ] https://freehire.me/jobs/senior-key-account-manager-m-f-d-fokus-telko-kunden-evoila-holding-gmbh-we-get-it-done-6qwc34fs | freehire | senior key account manager m f d fokus telko kunden evoila holding gmbh we get it done 6qwc34fs
 - [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
 - [ ] https://www.techmode.com/careers/ | techmode | careers
