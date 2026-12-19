@@ -2,6 +2,34 @@
 
 ## Pendientes
 
+- [ ] https://www.rula.com/psychiatrists/ca | rula | ca
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-m-w-d-fuer-psychiatrie-und-psychotherapie-fuer-pia-und-staeb-kbo-isk-125-26 | aerztestellen | facharzt m w d fuer psychiatrie und psychotherapie fuer pia und staeb kbo isk 125 26
+- [ ] https://www.walmart.com/ | walmart | DE — Marburger Bund Stellenbörse
+- [ ] https://www.walmart.com/help/article/walmart/534c4edc29204a6bb15145a61146bf51 | walmart | 534c4edc29204a6bb15145a61146bf51
+- [ ] https://one.walmart.com/content/uswire/en_us.html | one | en us.html
+- [ ] https://corporate.walmart.com/news/2026/10/walmart-holiday-meal-basket | corporate | walmart holiday meal basket
+- [ ] https://gscope.walmart.com/login | gscope | login
+- [ ] https://careers.walmart.com/us/en/home | careers | home
+- [ ] https://business.walmart.com/ | business | DE — Marburger Bund Stellenbörse
+- [ ] https://corporate.walmart.com/about/history | corporate | history
+- [ ] https://creator.walmart.com/account/login | creator | login
+- [ ] https://marketplace.walmart.com/ | marketplace | DE — Marburger Bund Stellenbörse
+- [ ] https://www.kliniken.de/fachabteilung/universitaetsklinik-fuer-radiologie-und-nuklearmedizin-magdeburg-161428F.html | kliniken | universitaetsklinik fuer radiologie und nuklearmedizin magdeburg 161428F.html
+- [ ] https://service.wirtschaft.nrw/internationales-arbeiten/berufsanerkennung/berufe/ | service | berufe
+- [ ] https://www.nejmcareercenter.org/job/1062458/physician-psychiatrist/?TrackID=1 | nejmcareercenter | physician psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1061081/psychiatrist-j1-visa-available-/?TrackID=1 | nejmcareercenter | psychiatrist j1 visa available 
+- [ ] https://www.nejmcareercenter.org/job/1062490/outpatient-psychiatrist/?TrackID=1 | nejmcareercenter | outpatient psychiatrist
+- [ ] https://www.medicaleconomics.com/view/researchers-ponder-best-ways-for-primary-care-to-integrate-mental-health-care | medicaleconomics | researchers ponder best ways for primary care to integrate mental health care
+- [ ] https://careers.insidehighered.com/jobs/full-time/riverside/ | careers | riverside
+- [ ] https://jobs.psychiatry.org/home/index.cfm | jobs | index.cfm
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://monster.com/jobs/q-psychiatrist-jobs-l-atlanta-ga | monster | q psychiatrist jobs l atlanta ga
+- [ ] https://www.monster.com/jobs/q-mental-health-jobs-l-atlanta-ga | monster | q mental health jobs l atlanta ga
+- [ ] https://www.monster.com/job-openings/part-time-parent-training-education-remote-group-therapist-california-licensed-san-francisco-ca--a23c4f8d-c6e3-4413-9222-be283ef2142b | monster | part time parent training education remote group therapist california licensed san francisco ca  a23c4f8d c6e3 4413 9222 be283ef2142b
+- [ ] https://www.monster.com/job-openings/supervising-psychiatrist-outpatient-pmhnp-supervision-augusta-ga-atlanta-ga--67727fea-52ee-4c72-86a0-d2507640a113 | monster | supervising psychiatrist outpatient pmhnp supervision augusta ga atlanta ga  67727fea 52ee 4c72 86a0 d2507640a113
+- [ ] https://www.medizinerkarriere.de/arzt-jobs/Bayern/Erlangen-Psychosomatische%20Medizin%20und%20Psychotherapie.html | medizinerkarriere | Erlangen Psychosomatische%20Medizin%20und%20Psychotherapie.html
+- [ ] https://medwing.com/jobs/de-de | medwing | de de
+
 - [ ] https://www.indeed.com/q-pmhnp-l-atlanta,-ga-jobs.html | indeed | q pmhnp l atlanta, ga jobs.html
 - [ ] https://www.glassdoor.com/Job/atlanta-director-mental-health-jobs-SRCH_IL.0,7_IC1155583_KO8,30.htm | glassdoor | atlanta director mental health jobs SRCH IL.0,7 IC1155583 KO8,30.htm
 - [ ] https://www.linkedin.com/jobs/peachford-hospital-jobs | Unknown | GA — LinkedIn Psychiatry

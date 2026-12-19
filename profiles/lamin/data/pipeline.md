@@ -2,6 +2,45 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/viewjob?jk=9eb403b7c9880306 | indeed | viewjob
+- [ ] https://www.indeed.com/q-saas-account-executive-l-atlanta,-ga-jobs.html | indeed | q saas account executive l atlanta, ga jobs.html
+- [ ] https://freehire.me/jobs/channel-manager-the-channel-standard-dh26pod2 | freehire | channel manager the channel standard dh26pod2
+- [ ] https://freehire.me/jobs/channel-manager-the-channel-standard-s6623jyr | freehire | channel manager the channel standard s6623jyr
+- [ ] https://www.indeed.com/q-telecommuting-sales-l-atlanta,-ga-jobs.html | indeed | q telecommuting sales l atlanta, ga jobs.html
+- [ ] https://www.xing.com/jobs/key-account-manager-telekommunikation-(m-w) | xing | key account manager telekommunikation (m w)
+- [ ] https://freehire.me/jobs/key-account-manager-m-w-d-hyrup-gmbh-sej65cdv | freehire | key account manager m w d hyrup gmbh sej65cdv
+- [ ] https://www.jobswithoutgerman.de/roles/account-executive/ | jobswithoutgerman | account executive
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://www.stepstone.de/jobs/leitung-key-account-management/in-deutschland | stepstone | in deutschland
+- [ ] https://de.linkedin.com/jobs/channel-account-manager-stellen | Unknown | Germany — LinkedIn Telecom
+- [ ] https://www.verizon.com/business/products/security/network-cloud-security/sase-management/ | verizon | sase management
+- [ ] https://job-boards.greenhouse.io/telnyx54/jobs/7991780003 | telnyx54 | Greenhouse — Telecom
+- [ ] https://jobs.ashbyhq.com/hyperbolic/25524c45-f5d4-4fec-93b3-89bc035f379f | jobs | 25524c45 f5d4 4fec 93b3 89bc035f379f
+- [ ] https://jobs.ashbyhq.com/fortreum/b917efd2-caee-4867-b320-dc46504d078f | jobs | b917efd2 caee 4867 b320 dc46504d078f
+- [ ] https://jobs.ashbyhq.com/skydio/ | jobs | skydio
+- [ ] https://jobs.ashbyhq.com/cognition/3e5eec74-d8ac-4425-8046-1cffdcaa6853 | jobs | 3e5eec74 d8ac 4425 8046 1cffdcaa6853
+- [ ] https://jobs.lever.co/bluecatnetworks/927730c0-0555-4595-a01f-c7da45977cde | bluecatnetworks | Lever — Telecom
+- [ ] https://mail.google.com/ | mail | Telecom Careers
+- [ ] https://history.paypal.com/us/cshelp/topic/help_account_personal | history | help account personal
+- [ ] https://account.box.com/login | account | login
+- [ ] https://www.rentahuman.ai/bounties/TioA3u8ecRQtGoD1Boo3 | rentahuman | TioA3u8ecRQtGoD1Boo3
+- [ ] https://rentahuman.ai/bounties/IXYwd9FKQWG9G8wpiQpz | rentahuman | IXYwd9FKQWG9G8wpiQpz
+- [ ] https://rentahuman.ai/bounties/f60cd68412554f84f8d3 | rentahuman | f60cd68412554f84f8d3
+- [ ] https://rentahuman.ai/bounties/uGLqgbjgwDS2CrCBeLUJ | rentahuman | uGLqgbjgwDS2CrCBeLUJ
+- [ ] https://rentahuman.ai/bounties/PvOwzxe5B31WcVRGQAND | rentahuman | PvOwzxe5B31WcVRGQAND
+- [ ] https://rentahuman.ai/bounties/de4008914f40b775833c | rentahuman | de4008914f40b775833c
+- [ ] https://rentahuman.ai/bounties/CDvYYIKlfUMx2HEEi9S7 | rentahuman | CDvYYIKlfUMx2HEEi9S7
+- [ ] https://rentahuman.ai/bounties/RMulDF9eLSF5vrYDaYuX | rentahuman | RMulDF9eLSF5vrYDaYuX
+- [ ] https://rentahuman.ai/bounties/wXCnLp2BPsPlgt05jALU | rentahuman | wXCnLp2BPsPlgt05jALU
+- [ ] https://rentahuman.ai/bounties/a73acddb54c9e7b96594 | rentahuman | a73acddb54c9e7b96594
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/msg_FGjoHPY7y3LH/new-job-opening-account-executive-at-spara-saas-in | community | new job opening account executive at spara saas in
+- [ ] https://community.revgenius.com/x/chat-fulltime-jobs/msg_IC7s5Iu3bLlz/new-enterprise-account-executive-role-at-activepie | community | new enterprise account executive role at activepie
+- [ ] https://www.monster.com/job-openings/principal-account-executive--704050a2-4ce0-4c42-9b89-313bf145e8b6 | monster | principal account executive  704050a2 4ce0 4c42 9b89 313bf145e8b6
+- [ ] https://www.salesjob.de/jobs/key-account-manager-jobs-essen/ | salesjob | key account manager jobs essen
+- [ ] https://germantechjobs.de/events/DjangoCon-Europe-2027-all | germantechjobs | DjangoCon Europe 2027 all
+- [ ] https://germantechjobs.de/events/Europe-Tire-Innovation-Summit-2026-Stuttgart | germantechjobs | Europe Tire Innovation Summit 2026 Stuttgart
+- [ ] https://germantechjobs.de/en/events/MLConf-Berlin-2026-Berlin | germantechjobs | MLConf Berlin 2026 Berlin
+
 - [ ] https://itggroup.com/locations/atlanta-georgia.html | itggroup | atlanta georgia.html
 - [ ] https://www.databricks.com/company/careers/field-engineering---fe-direct-enterprise/solutions-architect---telco-8880391002 | databricks | solutions architect   telco 8880391002
 - [ ] https://www.linkedin.com/jobs/view/enterprise-solution-sales-executive-cloud-atlanta-ga-at-burrell-associates-executive-search-2808513830 | burrell associates executive search | enterprise solution sales executive cloud atlanta ga

@@ -5567,6 +5567,38 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "mxufkwke39am",
+      "addedAt": "2026-12-19T13:06:22.046Z",
+      "status": "pending",
+      "url": "https://job-boards.greenhouse.io/telnyx54/jobs/7991780003",
+      "company": "telnyx54",
+      "title": "Greenhouse",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "greenhouse",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
+    },
+    {
+      "id": "mxufkwki0c5z",
+      "addedAt": "2026-12-19T13:06:22.050Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/bluecatnetworks/927730c0-0555-4595-a01f-c7da45977cde",
+      "company": "bluecatnetworks",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null
