@@ -2,6 +2,41 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/viewjob?jk=57d690630b7064c9 | indeed | viewjob
+- [ ] https://middlegaworks.com/job/solutions-consultant/ | middlegaworks | solutions consultant
+- [ ] https://www.jobijoba.de/Stellenangebote/Account-Manager_Deutsche-Telekom-Jobs | jobijoba | Account Manager Deutsche Telekom Jobs
+- [ ] https://freehire.me/jobs/key-account-manager-m-w-d-netcom-connected-services-nrceybom | freehire | key account manager m w d netcom connected services nrceybom
+- [ ] https://hyperhired.com/industries/specialized-sales-recruiting/hire-telecom-sales-reps/ | hyperhired | hire telecom sales reps
+- [ ] https://www.1global.com/vacancy/7AB843E59D | 1global | 7AB843E59D
+- [ ] https://webhosting.today/job-offer/sectigo-enterprise-sales-account-executive-english-german-speaking/ | webhosting | sectigo enterprise sales account executive english german speaking
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://www.stepstone.de/jobs/key-account-manager/in-eschborn | stepstone | in eschborn
+- [ ] https://www.stepstone.de/jobs/account-management/in-deutschland | stepstone | in deutschland
+- [ ] https://www.stepstone.de/stellenangebote--Key-Account-Manager-m-w-d-Vertrieb-Stuttgart-SOLCOM-GmbH--13438896-inline.html | stepstone | stellenangebote  Key Account Manager m w d Vertrieb Stuttgart SOLCOM GmbH  13438896 inline.html
+- [ ] https://de.linkedin.com/jobs/view/sales-account-manager-deutschland-at-vox-group-3764178491 | vox group | sales account manager deutschland
+- [ ] https://otgconsulting.net/blog/sd-wan-is-commoditized-sase-is-the-new-battleground-what-mid-market-buyers-must-know/ | otgconsulting | sd wan is commoditized sase is the new battleground what mid market buyers must know
+- [ ] https://www.expandware.com/services/networking/sd-wan-and-sase/ | expandware | sd wan and sase
+- [ ] https://jobs.ashbyhq.com/brightwheel/35ab0903-527a-4de0-bad8-0302416b83d9 | jobs | 35ab0903 527a 4de0 bad8 0302416b83d9
+- [ ] https://jobs.ashbyhq.com/horizon3ai/62c9ad28-2928-4fa9-bebe-4af72267c517 | jobs | 62c9ad28 2928 4fa9 bebe 4af72267c517
+- [ ] https://jobs.lever.co/xsolla | xsolla | Lever — Telecom
+- [ ] https://mail.yahoo.com/ | mail | Telecom Careers
+- [ ] https://connect.comptia.org/events/channel-training/cam-training-2021 | connect | cam training 2021
+- [ ] https://www.nordstromrack.com/clearance?msockid=0eccb93f401a6efe39c8a10941776f6e | nordstromrack | clearance
+- [ ] https://www.estatesales.net/NY/Buffalo | estatesales | Buffalo
+- [ ] https://www.nordstrom.com/browse/sale?msockid=0eccb93f401a6efe39c8a10941776f6e | nordstrom | sale
+- [ ] https://community.revgenius.com/members/prof_4Vk13Rdz0NJU | community | prof 4Vk13Rdz0NJU
+- [ ] https://www.repvue.com/companies/Datadog | repvue | Datadog
+- [ ] https://builtin.com/job/sales/regional-partner-manager-northeast/1295731 | builtin | 1295731
+- [ ] https://builtin.com/job/account-executive-b2b-saas-d-f-m/8791853 | builtin | 8791853
+- [ ] https://www.ycombinator.com/jobs/role/recruiting-hr/austin | ycombinator | austin
+- [ ] https://www.stellenanzeigen.de/job/it-systemkaufmann-als-account-manager-m-w-d-vollzeit-teilzeit-berlin-sde-94958/ | stellenanzeigen | it systemkaufmann als account manager m w d vollzeit teilzeit berlin sde 94958
+- [ ] https://recruiting.gruenderszene.de/jobs/60438442-sales-associate-m-w-d-bei-lifebuilding-education | recruiting | 60438442 sales associate m w d bei lifebuilding education
+- [ ] https://t3n.de/jobs/job/atelier-gardeur-gmbh/mitarbeiter-m-w-d-e-commerce/ | t3n | mitarbeiter m w d e commerce
+- [ ] https://jobs.golem.de/cybersecurity/jobs/cloud-security-in-sachsen | jobs | cloud security in sachsen
+- [ ] https://germantechjobs.de/en/about | germantechjobs | about
+- [ ] https://germantechjobs.de/jobs/all/Heilbronn | germantechjobs | Heilbronn
+- [ ] https://germantechjobs.de/events/MLcon-Amsterdam-2027-all | germantechjobs | MLcon Amsterdam 2027 all
+
 - [ ] https://www.indeed.com/viewjob?jk=9eb403b7c9880306 | indeed | viewjob
 - [ ] https://www.indeed.com/q-saas-account-executive-l-atlanta,-ga-jobs.html | indeed | q saas account executive l atlanta, ga jobs.html
 - [ ] https://freehire.me/jobs/channel-manager-the-channel-standard-dh26pod2 | freehire | channel manager the channel standard dh26pod2

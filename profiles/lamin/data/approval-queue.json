@@ -5599,6 +5599,22 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "mxxamcm05qn8",
+      "addedAt": "2026-12-21T13:10:49.944Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/xsolla",
+      "company": "xsolla",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null

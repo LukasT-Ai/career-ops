@@ -2,6 +2,44 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/q-medical-director-psychiatry-l-georgia-jobs.html | indeed | q medical director psychiatry l georgia jobs.html
+- [ ] https://indeed.com/jobs?from=mobRdr&l=Atlanta%2C+GA&q=Medical+Director | indeed | jobs
+- [ ] https://www.linkedin.com/jobs/psychiatrist-researcher-jobs | Unknown | GA — LinkedIn Psychiatry
+- [ ] https://www.linkedin.com/jobs/family-psychiatric-mental-health-nurse-practitioner-jobs-atlanta-metropolitan-area | Unknown | GA — LinkedIn Psychiatry
+- [ ] https://linkedin.com/jobs/+-doctor-suicide-+-26-year-old-+-1889-+-prussic-acid-jobs | Unknown | GA — LinkedIn Psychiatry
+- [ ] https://jobs.practicelink.com/jobs/physician/psychiatry/georgia/ | jobs | georgia
+- [ ] https://www.linkedin.com/jobs/psychiatric-nurse-practitioner-jobs-pasadena-ca | Unknown | CA — LinkedIn Psychiatry
+- [ ] https://www.heinrich-sengelmann-kliniken.de/job/6196-2278/fachaerztin-facharzt/ | heinrich-sengelmann-kliniken | fachaerztin facharzt
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/fachaerztin-fuer-psychiatrie-und-psychotherapie-m-w-d-380454-1a-1 | aerztestellen | fachaerztin fuer psychiatrie und psychotherapie m w d 380454 1a 1
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-psychiatrie-psychotherapie-gpia-m-w-d-4598 | aerztestellen | facharzt psychiatrie psychotherapie gpia m w d 4598
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/assistenzaerztin-oder-fachaerztin-fuer-psychiatrie-und-psychotherapie-m-w-d-2439039-199395 | aerztestellen | assistenzaerztin oder fachaerztin fuer psychiatrie und psychotherapie m w d 2439039 199395
+- [ ] https://www.instagram.com/explore/locations/414206315807158/ | instagram | 414206315807158
+- [ ] https://www.instagram.com/explore/locations/240790525/aktobe/ | instagram | aktobe
+- [ ] https://www.instagram.com/explore/locations/ | instagram | locations
+- [ ] https://www.instagram.com/explore/locations/471603481/tecnm---el-llano/ | instagram | tecnm   el llano
+- [ ] https://www.instagram.com/explore/locations/5300983/hagerty-hall/ | instagram | hagerty hall
+- [ ] https://www.instagram.com/explore/locations/471869458/echo-mountain/ | instagram | echo mountain
+- [ ] https://de.indeed.com/q-psychiatrie-professor-jobs.html | de | q psychiatrie professor jobs.html
+- [ ] https://www.auswandernschweiz.ch/post/psychotherapeut-schweiz-psyko-anerkennung-approbation-grundversicherung | auswandernschweiz | psychotherapeut schweiz psyko anerkennung approbation grundversicherung
+- [ ] https://aerztestellen.aerzteblatt.de/de/redaktion/deutschland-approbation-auslaendische-aerzte | aerztestellen | deutschland approbation auslaendische aerzte
+- [ ] https://www.samhsa.gov/sites/default/files/partners-behavioral-health-tribes.pdf | samhsa | partners behavioral health tribes.pdf
+- [ ] https://www.integration.samhsa.gov/integrated-care-models/behavioral-health-in-primary-care | integration | behavioral health in primary care
+- [ ] https://www.nejmcareercenter.org/job/1062068/psychiatrist-outpatient-400k/?TrackID=1 | nejmcareercenter | psychiatrist outpatient 400k
+- [ ] https://www.nejmcareercenter.org/job/1063066/psychiatrist-new-inpatient-facilities/?TrackID=1 | nejmcareercenter | psychiatrist new inpatient facilities
+- [ ] https://www.nejmcareercenter.org/job/1062243/outpatient-psychiatrist-in-lafayette-in-iu-health/?TrackID=1 | nejmcareercenter | outpatient psychiatrist in lafayette in iu health
+- [ ] https://healthecareers.com/articles/healthcare-news/healthcare-psychiatrist-shortage | healthecareers | healthcare psychiatrist shortage
+- [ ] https://www.medicaleconomics.com/view/physician-author-takes-on-moral-injury-in-medicine-in-new-book | medicaleconomics | physician author takes on moral injury in medicine in new book
+- [ ] https://careers.insidehighered.com/jobs/health-and-medical/assistant-professor/5/ | careers | 5
+- [ ] https://www.usajobs.gov/job/890628600 | usajobs | 890628600
+- [ ] https://www.usajobs.gov/job/895307800 | usajobs | 895307800
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.ziprecruiter.com/Jobs/Remote-Psychiatric-Nurse-Practitioner/--in-Georgia | ziprecruiter |   in Georgia
+- [ ] https://www.careerbuilder.com/job-details/military-psychiatrist-u-s-army-tyrone-ga--0f6a1c04-024f-4ec4-9630-d0cc78a5734e | careerbuilder | military psychiatrist u s army tyrone ga  0f6a1c04 024f 4ec4 9630 d0cc78a5734e
+- [ ] https://www.careerbuilder.com/job-details/outpatient-psychiatrist-j1-waiver-eligible-chico-ca--db3bb1c3-5e57-4d30-8e8a-04f5adc59fae | careerbuilder | outpatient psychiatrist j1 waiver eligible chico ca  db3bb1c3 5e57 4d30 8e8a 04f5adc59fae
+- [ ] https://www.careerbuilder.com/job/JMD880B392H6AUS2FJP | careerbuilder | JMD880B392H6AUS2FJP
+- [ ] https://karriere.charite.de/fileadmin/user_upload/PDFs/web_ausbilldungsberufe_charite_07-2025.pdf | karriere | web ausbilldungsberufe charite 07 2025.pdf
+- [ ] https://www.dgppn.de/_Resources/Persistent/4a23d9909b8adab8914eb1074e99b273a8b6a93a/2026-05-20treuchtlingen.pdf | dgppn | 2026 05 20treuchtlingen.pdf
+
 - [ ] https://www.rula.com/psychiatrists/ca | rula | ca
 - [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-m-w-d-fuer-psychiatrie-und-psychotherapie-fuer-pia-und-staeb-kbo-isk-125-26 | aerztestellen | facharzt m w d fuer psychiatrie und psychotherapie fuer pia und staeb kbo isk 125 26
 - [ ] https://www.walmart.com/ | walmart | DE — Marburger Bund Stellenbörse
