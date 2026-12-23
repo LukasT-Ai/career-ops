@@ -5615,6 +5615,22 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "my05ghx7ux39",
+      "addedAt": "2026-12-23T13:09:37.339Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/bluecatnetworks/62538d78-da8a-4ba1-b037-aea264cfa743",
+      "company": "bluecatnetworks",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null

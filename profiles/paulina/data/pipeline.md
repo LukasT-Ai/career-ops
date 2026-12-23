@@ -2,6 +2,31 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/jobs?from=mobRdr&l=Decatur%2C+GA&q=Psychiatrist | indeed | jobs
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-fuer-psychiatrie-und-psychotherapie-m-w-d-2617838-199395 | aerztestellen | facharzt fuer psychiatrie und psychotherapie m w d 2617838 199395
+- [ ] https://www.praktischarzt.de/wp-content/uploads/jobs-html/6967549a73820/index.html | praktischarzt | index.html
+- [ ] https://indiatyping.com/index.php/english-to-hindi-typing | indiatyping | english to hindi typing
+- [ ] https://transliteration.io/typing/english-to-hindi-typing/ | transliteration | english to hindi typing
+- [ ] https://www.google.com/intl/hi/inputtools/try/ | google | try
+- [ ] https://www.transliteration.live/typing/english-to/hindi | transliteration | hindi
+- [ ] https://www.easyhindityping.com/ | easyhindityping | DE — Marburger Bund Stellenbörse
+- [ ] https://typingzoo.com/typing/english-to-hindi | typingzoo | english to hindi
+- [ ] https://translate.google.com/?hl=hi | translate | DE — Marburger Bund Stellenbörse
+- [ ] https://www.kliniken.de/fachabteilung/abteilung-fuer-allgemeine-psychiatrie-und-psychotherapie-152537F.html | kliniken | abteilung fuer allgemeine psychiatrie und psychotherapie 152537F.html
+- [ ] https://www.nejmcareercenter.org/job/1063956/psychiatrist/?TrackID=1 | nejmcareercenter | psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1063948/psychiatrist/?TrackID=1 | nejmcareercenter | psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1063371/physician-adult-psychiatry/?TrackID=1 | nejmcareercenter | physician adult psychiatry
+- [ ] https://careers.insidehighered.com/jobs/philadelphia/ | careers | philadelphia
+- [ ] https://careers.insidehighered.com/jobs/counseling/four-year-institution/2/ | careers | 2
+- [ ] https://careers.georgia.gov/internal-medicine-physician-board-certified-grha | careers | internal medicine physician board certified grha
+- [ ] https://careers.georgia.gov/forensic-psychologist-central-state-hospital | careers | forensic psychologist central state hospital
+- [ ] https://careers.georgia.gov/rehabilitation-coordinator-columbus | careers | rehabilitation coordinator columbus
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://ziprecruiter.com/Jobs/International-Remote-Mental-Health-Therapist/-in-Atlanta,GA | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.careerbuilder.com/job-details/psychiatrist-u-s-army-medical-corps-dacula-ga--ece00bf4-ff36-46f7-b41c-403eb8b0cd13 | careerbuilder | psychiatrist u s army medical corps dacula ga  ece00bf4 ff36 46f7 b41c 403eb8b0cd13
+- [ ] https://asklepios.com/luebben/unternehmen/bewerber/aerzte/facharztausbildung-psychiatrie | asklepios | facharztausbildung psychiatrie
+- [ ] https://www.klinikum.uni-heidelberg.de/department-fuer-psychosoziale-medizin-praevention-und-familiengesundheit/heidelberger-institut-fuer-psychotherapie-hip/ | klinikum | heidelberger institut fuer psychotherapie hip
+
 - [ ] https://www.indeed.com/q-medical-director-psychiatry-l-georgia-jobs.html | indeed | q medical director psychiatry l georgia jobs.html
 - [ ] https://indeed.com/jobs?from=mobRdr&l=Atlanta%2C+GA&q=Medical+Director | indeed | jobs
 - [ ] https://www.linkedin.com/jobs/psychiatrist-researcher-jobs | Unknown | GA — LinkedIn Psychiatry

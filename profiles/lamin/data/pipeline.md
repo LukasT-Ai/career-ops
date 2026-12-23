@@ -2,6 +2,37 @@
 
 ## Pendientes
 
+- [ ] https://teledataselect.com/tech-professional-services/ | teledataselect | tech professional services
+- [ ] https://fultonjunkremoval.com/telecom-services-in-atlanta/ | fultonjunkremoval | telecom services in atlanta
+- [ ] https://intermedia.pinpointhq.com/en/postings/9f1a98d4-c036-4ef7-b85e-c96f5227294e | intermedia | 9f1a98d4 c036 4ef7 b85e c96f5227294e
+- [ ] https://www.tryzipply.com/jobs/account-executive/berlin | tryzipply | berlin
+- [ ] https://www.arbeitnow.com/jobs/companies/ideals/enterprise-account-executive-berlin-berlin-germany-426670 | arbeitnow | enterprise account executive berlin berlin germany 426670
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://www.stepstone.de/stellenangebote--Key-Account-Manager-m-w-d-Wholesale-Saarbruecken-VSE-NET-GmbH--11080315-inline.html | stepstone | stellenangebote  Key Account Manager m w d Wholesale Saarbruecken VSE NET GmbH  11080315 inline.html
+- [ ] https://paceofficial.com/unified-sase-network-management-sase-management-platforms-vs-sd-wan-and-sse-alternatives/ | paceofficial | unified sase network management sase management platforms vs sd wan and sse alternatives
+- [ ] https://ringcentral.com/ccaas.html | ringcentral | ccaas.html
+- [ ] https://jobs.ashbyhq.com/ema/ec68e7e5-ef08-4de6-83a5-d858bd63dec5 | jobs | ec68e7e5 ef08 4de6 83a5 d858bd63dec5
+- [ ] https://jobs.ashbyhq.com/hiya/ff5aaa58-2642-4135-8981-28fad847bf76 | jobs | ff5aaa58 2642 4135 8981 28fad847bf76
+- [ ] https://jobs.ashbyhq.com/redpanda-data/9afb4352-bdf4-4d02-b68f-85c08a98207c | jobs | 9afb4352 bdf4 4d02 b68f 85c08a98207c
+- [ ] https://jobs.ashbyhq.com/uipath | jobs | uipath
+- [ ] https://jobs.ashbyhq.com/mistral.ai/3482aacf-a38f-4360-bc4d-b97e442e6167 | jobs | 3482aacf a38f 4360 bc4d b97e442e6167
+- [ ] https://jobs.lever.co/bluecatnetworks/62538d78-da8a-4ba1-b037-aea264cfa743 | bluecatnetworks | Lever — Telecom
+- [ ] https://www.nj.gov/treasury/taxation/businesses/salestax/index.shtml | nj | index.shtml
+- [ ] https://www.nordstromrack.com/clearance?msockid=1b79f231aa8e66652231ea09abe96791 | nordstromrack | clearance
+- [ ] https://www.nordstrom.com/browse/sale?msockid=1b79f231aa8e66652231ea09abe96791 | nordstrom | sale
+- [ ] https://cdtfa.ca.gov/taxes-and-fees/sutprograms.htm | cdtfa | sutprograms.htm
+- [ ] https://www.amazon.com/sale/s?k=sale | amazon | s
+- [ ] https://www.repvue.com/companies/HousecallPro/reviews/housecallpro-review-uhv6e7bx | repvue | housecallpro review uhv6e7bx
+- [ ] https://builtin.com/job/customer-implementation-project-manager/10747367 | builtin | 10747367
+- [ ] https://builtin.com/job/partner-account-manager-iii-specialist/10871757 | builtin | 10871757
+- [ ] https://builtin.com/job/sales-development-representative/13037527 | builtin | 13037527
+- [ ] https://angel.co/company/hubspot/jobs/789578-channel-account-executive-saas-sales | angel | 789578 channel account executive saas sales
+- [ ] https://www.ycombinator.com/jobs/role/operations/london | ycombinator | london
+- [ ] https://weworkremotely.com/remote-jobs/wrike-strategic-account-executive-8 | weworkremotely | wrike strategic account executive 8
+- [ ] https://t3n.de/jobs/job/costdata-gmbh/entwickler-programmierer-m-w-d/ | t3n | entwickler programmierer m w d
+- [ ] https://germantechjobs.de/en/startup-jobs | germantechjobs | startup jobs
+- [ ] https://germantechjobs.de/en/jobs/Product-Owner/all | germantechjobs | all
+
 - [ ] https://www.indeed.com/viewjob?jk=57d690630b7064c9 | indeed | viewjob
 - [ ] https://middlegaworks.com/job/solutions-consultant/ | middlegaworks | solutions consultant
 - [ ] https://www.jobijoba.de/Stellenangebote/Account-Manager_Deutsche-Telekom-Jobs | jobijoba | Account Manager Deutsche Telekom Jobs
