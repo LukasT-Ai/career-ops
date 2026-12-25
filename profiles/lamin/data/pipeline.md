@@ -2,6 +2,31 @@
 
 ## Pendientes
 
+- [ ] https://www.jobleads.com/de/job/key-account-manager-in-cyber-security-w-m-d--germany--edbec31da827b3fcd8c150b5a2bc3367e | jobleads | key account manager in cyber security w m d  germany  edbec31da827b3fcd8c150b5a2bc3367e
+- [ ] https://www.glocomms.com/en-de/job/enterprise-sales-executive-pr603042_1785154817 | glocomms | enterprise sales executive pr603042 1785154817
+- [ ] https://www.savecall.de/en/avaya-cloud-office/ | savecall | avaya cloud office
+- [ ] https://techsalesjobs.org/jobs/b32746b8-4a08-42e1-8426-4099461590b8 | techsalesjobs | b32746b8 4a08 42e1 8426 4099461590b8
+- [ ] https://atlas.now/jobs/sales/account-executive/enterprise/munich/ | atlas | munich
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://remotely.sha5r.com/job/7195/ | remotely | 7195
+- [ ] https://www.business.att.com/learn/articles/what-is-ccaas-and-how-is-it-different-from-ucaas | business | what is ccaas and how is it different from ucaas
+- [ ] https://jobs.ashbyhq.com/temporal | jobs | temporal
+- [ ] https://jobs.ashbyhq.com/Scale%20Army%20Careers?departmentId=5ad26115-eedc-4695-9fbf-c1bb219d74b9 | jobs | Scale%20Army%20Careers
+- [ ] https://jobs.ashbyhq.com/kong/fa3aecc8-d182-4eb2-895b-f7b9b1ade1db | jobs | fa3aecc8 d182 4eb2 895b f7b9b1ade1db
+- [ ] https://jobs.ashbyhq.com/Scale%20Army%20Careers | jobs | Scale%20Army%20Careers
+- [ ] https://jobs.lever.co/asapp-2/fe798f4c-76ea-44c4-ac24-4de18fb4931d | asapp-2 | Lever — Telecom
+- [ ] https://www.ziprecruiter.com/Jobs/Remote-Telecommunications/-in-Marietta,GA | ziprecruiter |  in Marietta,GA
+- [ ] https://www.careerbuilder.com/jobs-account-executive-in-alpharetta,ga | careerbuilder | jobs account executive in alpharetta,ga
+- [ ] https://www.monster.com/jobs/q-remote-telecommunications-jobs-l-atlanta-ga | monster | q remote telecommunications jobs l atlanta ga
+- [ ] https://www.monster.com/jobs/q-remote-communications-jobs-l-atlanta-ga | monster | q remote communications jobs l atlanta ga
+- [ ] https://builtin.com/jobs/remote/sales/leadership | builtin | leadership
+- [ ] https://www.ycombinator.com/jobs/location/berlin | ycombinator | berlin
+- [ ] https://weworkremotely.com/blog/remote-sales-jobs-a-comprehensive-guide | weworkremotely | remote sales jobs a comprehensive guide
+- [ ] https://www.kimeta.de/junior/accountmanager-in-berlin | kimeta | accountmanager in berlin
+- [ ] https://recruiting.gruenderszene.de/jobs/95707267-head-of-sales-micaraa-naturkosmetik-m-w-d-bei-micaraa-gmbh | recruiting | 95707267 head of sales micaraa naturkosmetik m w d bei micaraa gmbh
+- [ ] https://germantechjobs.de/startup-jobs | germantechjobs | startup jobs
+- [ ] https://germantechjobs.de/events/Agile-Testing-Days-2026-Berlin | germantechjobs | Agile Testing Days 2026 Berlin
+
 - [ ] https://teledataselect.com/tech-professional-services/ | teledataselect | tech professional services
 - [ ] https://fultonjunkremoval.com/telecom-services-in-atlanta/ | fultonjunkremoval | telecom services in atlanta
 - [ ] https://intermedia.pinpointhq.com/en/postings/9f1a98d4-c036-4ef7-b85e-c96f5227294e | intermedia | 9f1a98d4 c036 4ef7 b85e c96f5227294e

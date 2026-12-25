@@ -5631,6 +5631,22 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "my3079t69ued",
+      "addedAt": "2026-12-25T13:05:47.370Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/asapp-2/fe798f4c-76ea-44c4-ac24-4de18fb4931d",
+      "company": "asapp-2",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null

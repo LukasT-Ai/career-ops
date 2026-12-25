@@ -2,6 +2,24 @@
 
 ## Pendientes
 
+- [ ] https://psychewellnessgroup.com/california-psychiatry/ | psychewellnessgroup | california psychiatry
+- [ ] https://infiniteleadshub.com/b2b-database/full-database/state/united-states/list-of-psychiatrists-in-california | infiniteleadshub | list of psychiatrists in california
+- [ ] https://news.jobwoche.de/stellenangebote/oberaerztin-oberarzt-psychiatrie-psychotherapie-994/ | news | oberaerztin oberarzt psychiatrie psychotherapie 994
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-psychiatrie-und-psychotherapie-m-w-d-fuer-rufdienste-inklusive-medizin-35935 | aerztestellen | facharzt psychiatrie und psychotherapie m w d fuer rufdienste inklusive medizin 35935
+- [ ] https://www.bag.admin.ch/dam/de/sd-web/-34B2tRHbysI/art.50c_bst.b_ziff.1_kvv_weiterbildungsprogr_facharzt_psychiatrie_und_psychotherapie_vom_01012024.pdf | bag | art.50c bst.b ziff.1 kvv weiterbildungsprogr facharzt psychiatrie und psychotherapie vom 01012024.pdf
+- [ ] https://medisteg.de/fuer-aerzte/facharzt-stellen/psychiatrie | medisteg | psychiatrie
+- [ ] https://ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012578 | ris | GeltendeFassung.wxe
+- [ ] https://www.psyonline.at/contents/1530/psychotherapeutin-psychiaterin-psychologin | psyonline | psychotherapeutin psychiaterin psychologin
+- [ ] https://www.nejmcareercenter.org/job/1064599/physician-md-do-psychiatrist/?TrackID=1 | nejmcareercenter | physician md do psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1064869/psychiatrist-inpatient-adult-westport-ct/?TrackID=1 | nejmcareercenter | psychiatrist inpatient adult westport ct
+- [ ] https://www.nejmcareercenter.org/job/1064865/psychiatrist-per-diem-manchester-ct/?TrackID=1 | nejmcareercenter | psychiatrist per diem manchester ct
+- [ ] https://www.practicematch.com/physicians/jobs/psychiatry---child-and-adolescent | practicematch | psychiatry   child and adolescent
+- [ ] https://careers.georgia.gov/registered-nurse-prn | careers | registered nurse prn
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://ziprecruiter.com/Jobs/Work-From-Home-Psychiatric-Technician/--in-California | ziprecruiter |   in California
+- [ ] https://www.careerbuilder.com/job-details/psychiatrist-atlanta-ga--b70a8cf3-185c-4ca1-9f19-3c1bcc573387 | careerbuilder | psychiatrist atlanta ga  b70a8cf3 185c 4ca1 9f19 3c1bcc573387
+- [ ] https://www.monster.com/jobs/q-psychiatrist-jobs-l-lawrenceville-ga | monster | q psychiatrist jobs l lawrenceville ga
+
 - [ ] https://www.indeed.com/jobs?from=mobRdr&l=Decatur%2C+GA&q=Psychiatrist | indeed | jobs
 - [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-fuer-psychiatrie-und-psychotherapie-m-w-d-2617838-199395 | aerztestellen | facharzt fuer psychiatrie und psychotherapie m w d 2617838 199395
 - [ ] https://www.praktischarzt.de/wp-content/uploads/jobs-html/6967549a73820/index.html | praktischarzt | index.html
