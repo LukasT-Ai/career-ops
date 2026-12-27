@@ -2,6 +2,30 @@
 
 ## Pendientes
 
+- [ ] https://www.att.jobs/job/atlanta/b2b-sales-development-program/117/100931430048 | att | 100931430048
+- [ ] https://fiberfed.com/atlanta/ | fiberfed | atlanta
+- [ ] https://hiringcafe.com/jobs/solutions-consultant-atlanta-ga | hiringcafe | solutions consultant atlanta ga
+- [ ] https://wearedistributed.org/data/jobs/germany/account-executive | wearedistributed | account executive
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://jobs.smartrecruiters.com/AireSpring1/744000165305749-managed-enterprise-account-executive-us-remote- | jobs | 744000165305749 managed enterprise account executive us remote 
+- [ ] https://jobs.ashbyhq.com/formal/411783ef-c2dd-45bb-86c9-e27cc9ea89dc | jobs | 411783ef c2dd 45bb 86c9 e27cc9ea89dc
+- [ ] https://jobs.lever.co/zimperium/90d98954-0e42-4be1-a201-9f9edb7d3783 | zimperium | Lever — Telecom
+- [ ] https://jobs.lever.co/idt/9108ff88-6a5b-4df3-8612-46466888d397 | idt | Lever — Telecom
+- [ ] https://jobs.lever.co/eleostech/791c9e5f-7cbe-44f2-829a-1702f9aad2e7 | eleostech | Lever — Telecom
+- [ ] https://jobs.lever.co/ataccama/12e27f17-01ff-4156-b5c4-121f6bd8063d/apply | ataccama | Lever — Telecom
+- [ ] https://www.nordstromrack.com/clearance?msockid=022bfe41ae3a6d233652e67daff76c97 | nordstromrack | clearance
+- [ ] https://www.nordstrom.com/browse/sale?msockid=022bfe41ae3a6d233652e67daff76c97 | nordstrom | sale
+- [ ] https://www.facebook.com/marketplace/category/vehicles/ | facebook | vehicles
+- [ ] https://www.today.com/shop/deals | today | deals
+- [ ] https://www.cnn.com/cnn-underscored/deals/best-after-christmas-sales-2026-12-26 | cnn | best after christmas sales 2026 12 26
+- [ ] https://community.revgenius.com/x/intros/msg_Olp2CX57Xuvq/introduction-from-sarah-williams-experienced-opera | community | introduction from sarah williams experienced opera
+- [ ] https://community.revgenius.com/members/prof_D3iItdhNy35F | community | prof D3iItdhNy35F
+- [ ] https://monster.com/job-openings/account-executive-midmarket-remote-us-atlanta-ga--34c215d8-ee22-4eb9-b5c5-1086f4bf8e30 | monster | account executive midmarket remote us atlanta ga  34c215d8 ee22 4eb9 b5c5 1086f4bf8e30
+- [ ] https://t3n.de/jobs/kategorie/design | t3n | design
+- [ ] https://germantechjobs.de/en/jobs/Knauf-Information--Services-GmbH-IT-Inhouse-Consultant-SAP-S4HANA-Logistics-mfd | germantechjobs | Knauf Information  Services GmbH IT Inhouse Consultant SAP S4HANA Logistics mfd
+- [ ] https://germantechjobs.de/en/jobs/Support/remote | germantechjobs | remote
+- [ ] https://germantechjobs.de/en/jobs/Support/Frankfurt | germantechjobs | Frankfurt
+
 - [ ] https://www.jobleads.com/de/job/key-account-manager-in-cyber-security-w-m-d--germany--edbec31da827b3fcd8c150b5a2bc3367e | jobleads | key account manager in cyber security w m d  germany  edbec31da827b3fcd8c150b5a2bc3367e
 - [ ] https://www.glocomms.com/en-de/job/enterprise-sales-executive-pr603042_1785154817 | glocomms | enterprise sales executive pr603042 1785154817
 - [ ] https://www.savecall.de/en/avaya-cloud-office/ | savecall | avaya cloud office

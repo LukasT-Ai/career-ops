@@ -2,6 +2,28 @@
 
 ## Pendientes
 
+- [ ] https://www.indeed.com/q-psychiatric-nurse-practitioner-jobs-l-georgia-jobs.html | indeed | q psychiatric nurse practitioner jobs l georgia jobs.html
+- [ ] https://health.usnews.com/nurse-practitioners/psychiatric-nurse-practitioners/georgia | health | georgia
+- [ ] https://medic-connect.de/jobs/oberarzt-(m/w/d)-f%C3%BCr-psychiatrie-und-psychotherapie | medic-connect | d) f%C3%BCr psychiatrie und psychotherapie
+- [ ] https://www.instagram.com/psychiatrie.sans.filtre/ | instagram | psychiatrie.sans.filtre
+- [ ] https://www.instagram.com/cabinet_psychiatrieprdrbattas/ | instagram | cabinet psychiatrieprdrbattas
+- [ ] https://www.instagram.com/reel/Dge1MtfNwMr/ | instagram | Dge1MtfNwMr
+- [ ] https://www.instagram.com/sonneneckfachklinik/ | instagram | sonneneckfachklinik
+- [ ] https://www.instagram.com/reel/DFyCcEUOeHI/ | instagram | DFyCcEUOeHI
+- [ ] https://www.instagram.com/psy_massondavid/ | instagram | psy massondavid
+- [ ] https://www.instagram.com/reel/DgvXfduAtG0/ | instagram | DgvXfduAtG0
+- [ ] https://de.indeed.com/q-psychiatrie-home-office-jobs.html | de | q psychiatrie home office jobs.html
+- [ ] https://www.kliniken.de/fachabteilung/klinik-fuer-psychiatrie-und-psychotherapie-magdeburg-161596F.html | kliniken | klinik fuer psychiatrie und psychotherapie magdeburg 161596F.html
+- [ ] https://www.nejmcareercenter.org/job/1064887/psychiatrist-outpatient-geriatrics-hartford-ct/?TrackID=1 | nejmcareercenter | psychiatrist outpatient geriatrics hartford ct
+- [ ] https://www.nejmcareercenter.org/job/1064329/psychiatrist-new-inpatient-facilities/?TrackID=1 | nejmcareercenter | psychiatrist new inpatient facilities
+- [ ] https://www.nejmcareercenter.org/job/1064556/psychiatrist-outpatient/?TrackID=1 | nejmcareercenter | psychiatrist outpatient
+- [ ] https://careers.georgia.gov/registered-nurse-rn | careers | registered nurse rn
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.careerbuilder.com/job-details/psychiatrist-irvine-ca--91bb0cc9-433e-4657-874c-22d0661d7e2f | careerbuilder | psychiatrist irvine ca  91bb0cc9 433e 4657 874c 22d0661d7e2f
+- [ ] https://karriere.asklepios.com/Ausbildung-zur-Pflegefachkraft-mit-Vertiefung-Psychiatrie--de-j27024.html | karriere | Ausbildung zur Pflegefachkraft mit Vertiefung Psychiatrie  de j27024.html
+- [ ] https://jobs.schoen-klinik.de/Pflegefachkraft-Altenpfleger-oder-Gesundheits-und-Krankenp-de-j14582.html | jobs | Pflegefachkraft Altenpfleger oder Gesundheits und Krankenp de j14582.html
+- [ ] https://medwing.com/jobs/de-de/facility/ae4fc53a-518a-41a2-bfa4-7462e1bf6759 | medwing | ae4fc53a 518a 41a2 bfa4 7462e1bf6759
+
 - [ ] https://psychewellnessgroup.com/california-psychiatry/ | psychewellnessgroup | california psychiatry
 - [ ] https://infiniteleadshub.com/b2b-database/full-database/state/united-states/list-of-psychiatrists-in-california | infiniteleadshub | list of psychiatrists in california
 - [ ] https://news.jobwoche.de/stellenangebote/oberaerztin-oberarzt-psychiatrie-psychotherapie-994/ | news | oberaerztin oberarzt psychiatrie psychotherapie 994
