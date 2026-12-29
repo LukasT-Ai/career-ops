@@ -2,6 +2,33 @@
 
 ## Pendientes
 
+- [ ] https://www.channelpronetwork.com/2018/04/05/tpx-taps-aversano-and-delduca-as-channel-managers/ | channelpronetwork | tpx taps aversano and delduca as channel managers
+- [ ] https://salesjobs.now/atlanta-sales-jobs/partner-sales | salesjobs | partner sales
+- [ ] https://www.remotely.de/job/michael-page-account-manager-mwd-it-and-telekommunikation | remotely | michael page account manager mwd it and telekommunikation
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://www.mtrx.com/solutions/sd-wan-sase/ | mtrx | sd wan sase
+- [ ] https://www.indeed.com/q-ccaas-l-us-online-jobs.html | indeed | q ccaas l us online jobs.html
+- [ ] https://www.indeed.com/q-ccaas-l-anywhere-in-us-remote-jobs.html | indeed | q ccaas l anywhere in us remote jobs.html
+- [ ] https://careers.zoom.us/jobs/search | careers | search
+- [ ] https://jobs.ashbyhq.com/como/71f2e315-5820-4b9b-939f-7bace7d21e1c | jobs | 71f2e315 5820 4b9b 939f 7bace7d21e1c
+- [ ] https://jobs.ashbyhq.com/zilliz/c66d742f-a21b-4c13-a520-f014b5cf77b3 | jobs | c66d742f a21b 4c13 a520 f014b5cf77b3
+- [ ] https://jobs.ashbyhq.com/supabase | jobs | supabase
+- [ ] https://support.google.com/mail/answer/56256?hl=en-EN | support | 56256
+- [ ] https://www.nordstromrack.com/clearance?msockid=045a8d2e828f6f7d1c8a951083bb6ef7 | nordstromrack | clearance
+- [ ] https://www.nordstrom.com/browse/sale?msockid=045a8d2e828f6f7d1c8a951083bb6ef7 | nordstrom | sale
+- [ ] https://www.cnn.com/cnn-underscored/deals/best-black-friday-deals-2026-11-28 | cnn | best black friday deals 2026 11 28
+- [ ] https://www.repvue.com/sales-jobs/new-york/technology | repvue | technology
+- [ ] https://www.ziprecruiter.com/Jobs/Remote-Telecom/-in-Stone-Mountain,GA | ziprecruiter |  in Stone Mountain,GA
+- [ ] https://www.monster.com/job-openings/account-executive-financial-services-juneau-ak--bb9c93d5-0612-4c3f-9980-9db3740e6276 | monster | account executive financial services juneau ak  bb9c93d5 0612 4c3f 9980 9db3740e6276
+- [ ] https://builtin.com/company/bcm-one/teams | builtin | teams
+- [ ] https://builtin.com/company/grid4-communications-inc/jobs | builtin | jobs
+- [ ] https://builtin.com/job/account-executive-net-new-logo-sales/8954366 | builtin | 8954366
+- [ ] https://builtin.com/job/business-account-manager/13856292 | builtin | 13856292
+- [ ] https://www.ycombinator.com/jobs/location/munich | ycombinator | munich
+- [ ] https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2 | weworkremotely | red hat sales account manager 2
+- [ ] https://weworkremotely.com/remote-jobs/sumo-logic-enterprise-account-executive-iii | weworkremotely | sumo logic enterprise account executive iii
+- [ ] https://www.salesjob.de/jobs/key-account-manager-jobs-karlsruhe/ | salesjob | key account manager jobs karlsruhe
+
 - [ ] https://www.att.jobs/job/atlanta/b2b-sales-development-program/117/100931430048 | att | 100931430048
 - [ ] https://fiberfed.com/atlanta/ | fiberfed | atlanta
 - [ ] https://hiringcafe.com/jobs/solutions-consultant-atlanta-ga | hiringcafe | solutions consultant atlanta ga

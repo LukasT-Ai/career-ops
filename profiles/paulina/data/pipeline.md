@@ -2,6 +2,35 @@
 
 ## Pendientes
 
+- [ ] https://shallowfordwellness.com/who-we-treat/ | shallowfordwellness | who we treat
+- [ ] https://aerztestellen.aerzteblatt.de/de/stellen/oberarzt/psychiatrie-und-psychotherapie-0 | aerztestellen | psychiatrie und psychotherapie 0
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-w-m-d-psychiatrie-und-oder-psychotherapie-fuer-die-ambulante-heimversorgung-im-4 | aerztestellen | facharzt w m d psychiatrie und oder psychotherapie fuer die ambulante heimversorgung im 4
+- [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-fuer-psychiatrie-und-psychotherapie-m-w-d-380164-1a-1 | aerztestellen | facharzt fuer psychiatrie und psychotherapie m w d 380164 1a 1
+- [ ] https://www.wayfair.com/?msockid=3af0b512391967e01473ad2c38796613 | wayfair | DE — Marburger Bund Stellenbörse
+- [ ] https://www.wayfair.com/furniture-and-decor~b571.html?msockid=3af0b512391967e01473ad2c38796613 | wayfair | furniture and decor~b571.html
+- [ ] https://www.facebook.com/wayfair/ | facebook | wayfair
+- [ ] https://www.realsimple.com/wayfair-furniture-decor-new-arrivals-may-2026-11958254 | realsimple | wayfair furniture decor new arrivals may 2026 11958254
+- [ ] https://www.foxnews.com/deals/wayfair-warehouse-clearout-sale?msockid=3af0b512391967e01473ad2c38796613 | foxnews | wayfair warehouse clearout sale
+- [ ] https://www.trustpilot.com/review/wayfair.com | trustpilot | wayfair.com
+- [ ] https://www.wayfairoutlets.com/ | wayfairoutlets | DE — Marburger Bund Stellenbörse
+- [ ] https://www.aboutwayfair.com/who-we-are | aboutwayfair | who we are
+- [ ] https://en.wikipedia.org/wiki/Wayfair | en | Wayfair
+- [ ] https://www.wayfair.co.uk/help-and-contact | wayfair | help and contact
+- [ ] https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012578 | ris | GeltendeFassung.wxe
+- [ ] https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008552 | ris | GeltendeFassung.wxe
+- [ ] https://library.samhsa.gov/sites/default/files/national-guidelines-crisis-care-pep24-01-037.pdf | library | national guidelines crisis care pep24 01 037.pdf
+- [ ] https://www.nejmcareercenter.org/job/1065472/physician-psychiatrist/?TrackID=1 | nejmcareercenter | physician psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1065625/adult-outpatient-psychiatrist/?TrackID=1 | nejmcareercenter | adult outpatient psychiatrist
+- [ ] https://www.medicaleconomics.com/view/pa-sues-character-ai-uhc-cuts-prior-auths-30-53-of-doctors-unsure-on-medicine-morning-medical-update-weekly-recap | medicaleconomics | pa sues character ai uhc cuts prior auths 30 53 of doctors unsure on medicine morning medical update weekly recap
+- [ ] https://careers.georgia.gov/charge-nurse-0 | careers | charge nurse 0
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.medi-jobs.de/stellengesuche/0/7905/ | medi-jobs | 7905
+- [ ] https://www.asklepios.com/karriere/standorte/hamburg-nord/berufe/mediziner-innen-in-der-psychiatrie | asklepios | mediziner innen in der psychiatrie
+- [ ] https://jobs.schoen-klinik.de/Pflegefachkraft-mwd-fuer-die-Psychiatrie-de-j14336.html | jobs | Pflegefachkraft mwd fuer die Psychiatrie de j14336.html
+- [ ] https://karriere.vivantes.de/berufe/aerztinnen/ | karriere | aerztinnen
+- [ ] https://psychiatrie.charite.de/behandlungsangebot/co_therapeutische_bereiche/spezialangebot_job_consult | psychiatrie | spezialangebot job consult
+- [ ] https://www.dgppn.de/aktuelles/stellungnahmen-und-positionen/verhaltenssuechte.html | dgppn | verhaltenssuechte.html
+
 - [ ] https://www.indeed.com/q-psychiatric-nurse-practitioner-jobs-l-georgia-jobs.html | indeed | q psychiatric nurse practitioner jobs l georgia jobs.html
 - [ ] https://health.usnews.com/nurse-practitioners/psychiatric-nurse-practitioners/georgia | health | georgia
 - [ ] https://medic-connect.de/jobs/oberarzt-(m/w/d)-f%C3%BCr-psychiatrie-und-psychotherapie | medic-connect | d) f%C3%BCr psychiatrie und psychotherapie
