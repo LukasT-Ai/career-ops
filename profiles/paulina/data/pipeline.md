@@ -2,6 +2,49 @@
 
 ## Pendientes
 
+- [ ] https://us.trabajo.org/job-5003-e05758bbdf9e19cbf38c5793d073c247 | us | job 5003 e05758bbdf9e19cbf38c5793d073c247
+- [ ] https://lakeview.com/ | lakeview | DE — Marburger Bund Stellenbörse
+- [ ] https://lakeview.com/assumable-loan/faq/ | lakeview | faq
+- [ ] https://lakeview.com/privacy-opt-out/ | lakeview | privacy opt out
+- [ ] https://lakeview.com/heloc/ | lakeview | heloc
+- [ ] https://lakeview.com/equity/ | lakeview | equity
+- [ ] https://lakeview.com/assumable-loan/ | lakeview | assumable loan
+- [ ] https://lakeview.com/contact-us/ | lakeview | contact us
+- [ ] https://lakeview.com/lakeview-powered-by-fastlane/ | lakeview | lakeview powered by fastlane
+- [ ] https://lakeview.com/privacy-policy/ | lakeview | privacy policy
+- [ ] https://lakeview.com/LLS_List_of_Licenses.pdf | lakeview | LLS List of Licenses.pdf
+- [ ] https://www.kliniken.de/fachabteilung/klinik-fuer-psychiatrie-psychotherapie-und-psychosomatik-salvador-allende-strasse-171032F.html | kliniken | klinik fuer psychiatrie psychotherapie und psychosomatik salvador allende strasse 171032F.html
+- [ ] https://www.bgames.com/game/worms-zone-a-slithery-snake/ | bgames | worms zone a slithery snake
+- [ ] https://www.bgames.com/ | bgames | DE — Ärztestellen Psychiatrie
+- [ ] https://www.bgames.com/game/snake-2048io/ | bgames | snake 2048io
+- [ ] https://www.bgames.com/game/m5-city-driver/ | bgames | m5 city driver
+- [ ] https://www.bgames.com/game/battleship-war-multiplayer/ | bgames | battleship war multiplayer
+- [ ] https://www.bgames.com/game/tsunami-brainrot-online/ | bgames | tsunami brainrot online
+- [ ] https://www.bgames.com/3d-games/ | bgames | 3d games
+- [ ] https://www.bgames.com/zombie-games/ | bgames | zombie games
+- [ ] https://www.bgames.com/teen-games/ | bgames | teen games
+- [ ] https://www.bgames.com/game/moto-road-rash-3d/ | bgames | moto road rash 3d
+- [ ] https://www.unispital-basel.ch/psychosomatik | unispital-basel | psychosomatik
+- [ ] https://www.samhsa.gov/sites/default/files/ssadirectory-mh.pdf | samhsa | ssadirectory mh.pdf
+- [ ] https://www.nejmcareercenter.org/job/1066619/psychiatrist/?TrackID=1 | nejmcareercenter | psychiatrist
+- [ ] https://www.nejmcareercenter.org/job/1065993/psychiatrist-j1-visa-available-/?TrackID=1 | nejmcareercenter | psychiatrist j1 visa available 
+- [ ] https://www.practicematch.com/physicians/jobs/psychiatry/inpatient/california | practicematch | california
+- [ ] https://jobs.chronicle.com/jobs/health-services/cincinnati/ | jobs | cincinnati
+- [ ] https://careers.georgia.gov/psychiatrist-georgia-regional-hospital-atlanta | careers | psychiatrist georgia regional hospital atlanta
+- [ ] https://www.usajobs.gov/job/889563200 | usajobs | 889563200
+- [ ] https://www.usajobs.gov/job/896351300 | usajobs | 896351300
+- [ ] https://www.usajobs.gov/job/894509100 | usajobs | 894509100
+- [ ] https://www.usajobs.gov/job/896624700 | usajobs | 896624700
+- [ ] https://www.ziprecruiter.com/c/Rula-Health/Job/Psychiatrist-(MD-DO)-Remote-(Independent-Contractor)/-in-Atlanta,GA?jid=2f30970dad2caf6a | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.ziprecruiter.com/Jobs/Virtual-Remote-Pediatric-Telemedicine/-in-Atlanta,GA | ziprecruiter |  in Atlanta,GA
+- [ ] https://www.careerbuilder.com/jobs-psychiatrist-to-the-stars | careerbuilder | jobs psychiatrist to the stars
+- [ ] https://www.kimeta.de/stellenangebote-suchtmedizin | kimeta | stellenangebote suchtmedizin
+- [ ] https://www.jobware.de/job/facharzt-fuer-psychiatrie-und-psychotherapie-m-w-d-praxis-am-kurpark-061967248 | jobware | facharzt fuer psychiatrie und psychotherapie m w d praxis am kurpark 061967248
+- [ ] https://www.jobware.de/jobs--fuer-homeoffice | jobware | jobs  fuer homeoffice
+- [ ] https://www.jobware.de/jobs--fuer-gelsenkirchen | jobware | jobs  fuer gelsenkirchen
+- [ ] https://www.helios-gesundheit.de/karriere/job/0bb85f3e-e563-48db-b52e-70e2e6192da4/ | helios-gesundheit | 0bb85f3e e563 48db b52e 70e2e6192da4
+- [ ] https://www.medi-karriere.de/facharzt-jobs/baden-wuerttemberg/ | medi-karriere | baden wuerttemberg
+
 - [ ] https://shallowfordwellness.com/who-we-treat/ | shallowfordwellness | who we treat
 - [ ] https://aerztestellen.aerzteblatt.de/de/stellen/oberarzt/psychiatrie-und-psychotherapie-0 | aerztestellen | psychiatrie und psychotherapie 0
 - [ ] https://aerztestellen.aerzteblatt.de/de/stelle/facharzt-w-m-d-psychiatrie-und-oder-psychotherapie-fuer-die-ambulante-heimversorgung-im-4 | aerztestellen | facharzt w m d psychiatrie und oder psychotherapie fuer die ambulante heimversorgung im 4

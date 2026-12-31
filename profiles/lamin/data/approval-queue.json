@@ -5711,6 +5711,38 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "mybksh7twgqd",
+      "addedAt": "2026-12-31T13:04:18.473Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/scality/f3616867-e11d-4db2-9328-aea749c95c98",
+      "company": "scality",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
+    },
+    {
+      "id": "mybksh800isz",
+      "addedAt": "2026-12-31T13:04:18.480Z",
+      "status": "pending",
+      "url": "https://jobs.lever.co/insiderone",
+      "company": "insiderone",
+      "title": "Lever",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "lever",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null

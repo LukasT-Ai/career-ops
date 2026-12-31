@@ -2,6 +2,32 @@
 
 ## Pendientes
 
+- [ ] https://fibi.live/business-internet-atlanta | fibi | business internet atlanta
+- [ ] https://nextraise.ai/jobs/sales-channel-regional-partners-southeast-at-meter-0d0e3d9cb36c | nextraise | sales channel regional partners southeast at meter 0d0e3d9cb36c
+- [ ] https://center.jobs.personio.de/job/2881315 | center | 2881315
+- [ ] https://www.salespotentials.com/jobs/key-account-manager-cyber-security-itk-mwd-nc1-a/ | salespotentials | key account manager cyber security itk mwd nc1 a
+- [ ] https://talent.emcap.com/companies/zoom/jobs/87073199-account-executive-enterprise-south-germany | talent | 87073199 account executive enterprise south germany
+- [ ] https://remotefirstjobs.com/companies/cloudflare/jobs/senior-named-account-executive-new-business-888533 | remotefirstjobs | senior named account executive new business 888533
+- [ ] https://www.stepstone.de/jobs/account-manager-in-telekommunikation?q=Account Manager/in Telekommunikation | stepstone | account manager in telekommunikation
+- [ ] https://de.linkedin.com/jobs/view/account-manager-m-w-d-cloud-l%C3%B6sungen-at-netgociando-3422502799 | netgociando | account manager m w d cloud l%C3%B6sungen
+- [ ] https://freehire.me/jobs/ucaas-critical-communications-sales-sled-account-manager-northern-california-bay-area-itmanagementcorpdba101voice-k5eso3re | freehire | ucaas critical communications sales sled account manager northern california bay area itmanagementcorpdba101voice k5eso3re
+- [ ] https://jobs.ashbyhq.com/temporal/df242664-5e3f-464b-9b30-b21fcf733f0b | jobs | df242664 5e3f 464b 9b30 b21fcf733f0b
+- [ ] https://jobs.ashbyhq.com/temporal/e036fe33-9540-4c4c-b519-e33181eab2fd | jobs | e036fe33 9540 4c4c b519 e33181eab2fd
+- [ ] https://jobs.ashbyhq.com/Lambda/2c7c6160-3d0f-4d95-a293-015554ec5260 | jobs | 2c7c6160 3d0f 4d95 a293 015554ec5260
+- [ ] https://jobs.lever.co/scality/f3616867-e11d-4db2-9328-aea749c95c98 | scality | Lever — Telecom
+- [ ] https://jobs.lever.co/insiderone | insiderone | Lever — Telecom
+- [ ] https://www.nordstromrack.com/clearance?msockid=33be72c4ec5d6018041c6a84ed186178 | nordstromrack | clearance
+- [ ] https://www.nordstrom.com/browse/sale?msockid=33be72c4ec5d6018041c6a84ed186178 | nordstrom | sale
+- [ ] https://www.estatesales.net/NJ/Mahwah/07495 | estatesales | 07495
+- [ ] https://www.zillow.com/mahwah-township-nj/sold/?msockid=33be72c4ec5d6018041c6a84ed186178 | zillow | sold
+- [ ] https://www.realtor.com/realestateandhomes-search/Mahwah_NJ/show-recently-sold?msockid=33be72c4ec5d6018041c6a84ed186178 | realtor | show recently sold
+- [ ] https://www.careerbuilder.com/job-details/mid-market-account-executive-east-miami-fl--a6651127-eb4a-44d4-9c5a-294325dbf856 | careerbuilder | mid market account executive east miami fl  a6651127 eb4a 44d4 9c5a 294325dbf856
+- [ ] https://www.monster.com/job-openings/account-executive--fb23f47d-014d-4f49-9832-a71724a832e9 | monster | account executive  fb23f47d 014d 4f49 9832 a71724a832e9
+- [ ] https://www.ycombinator.com/jobs/role/recruiting-hr/united-states | ycombinator | united states
+- [ ] https://www.ycombinator.com/jobs/role/operations/chicago | ycombinator | chicago
+- [ ] https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager | weworkremotely | red hat sales account manager
+- [ ] https://jobs.golem.de/marketing-design/jobs/account-manager-it-in-frankfurt-am-main | jobs | account manager it in frankfurt am main
+
 - [ ] https://www.channelpronetwork.com/2018/04/05/tpx-taps-aversano-and-delduca-as-channel-managers/ | channelpronetwork | tpx taps aversano and delduca as channel managers
 - [ ] https://salesjobs.now/atlanta-sales-jobs/partner-sales | salesjobs | partner sales
 - [ ] https://www.remotely.de/job/michael-page-account-manager-mwd-it-and-telekommunikation | remotely | michael page account manager mwd it and telekommunikation
