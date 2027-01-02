@@ -5743,6 +5743,22 @@
       "reportPath": null,
       "submittedAt": null,
       "error": null
+    },
+    {
+      "id": "myefrzq2xeu4",
+      "addedAt": "2027-01-02T13:07:16.250Z",
+      "status": "pending",
+      "url": "https://job-boards.greenhouse.io/ziro/jobs/4423327009",
+      "company": "ziro",
+      "title": "Greenhouse",
+      "location": "Telecom",
+      "score": 0,
+      "ats": "greenhouse",
+      "resumePath": "C:\\Users\\Lukas\\career-ops\\profiles\\lamin\\output\\cv-de-lamin.pdf",
+      "coverLetterPath": null,
+      "reportPath": null,
+      "submittedAt": null,
+      "error": null
     }
   ],
   "lastNotified": null

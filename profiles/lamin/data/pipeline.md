@@ -2,6 +2,26 @@
 
 ## Pendientes
 
+- [ ] https://www.linkedin.com/jobs/view/senior-product-manager-ccaas-at-cox-communications-2755817887 | cox communications | senior product manager ccaas
+- [ ] https://applyjobs.org/roles/sales/germany | applyjobs | germany
+- [ ] https://www.commvault.com/careers/jobs/5454376008 | commvault | 5454376008
+- [ ] https://www.paloaltonetworks.com/cyberpedia/what-are-managed-sase-services | paloaltonetworks | what are managed sase services
+- [ ] https://www.remotenomadjobs.com/remote-jobs/account-executive-6b2b41bf53f07531e88e4811 | remotenomadjobs | account executive 6b2b41bf53f07531e88e4811
+- [ ] https://www.indeed.com/viewjob?jk=dbad78bacafb53e9 | indeed | viewjob
+- [ ] https://job-boards.greenhouse.io/ziro/jobs/4423327009 | ziro | Greenhouse — Telecom
+- [ ] https://jobs.ashbyhq.com/Sierra/?from_theconsensus=1 | jobs | Sierra
+- [ ] https://accounts.intuit.com/index.html | accounts | index.html
+- [ ] https://www.nordstromrack.com/clearance?msockid=2f58d0c32c9961643a48c8812d516089 | nordstromrack | clearance
+- [ ] https://www.nordstrom.com/browse/sale?msockid=2f58d0c32c9961643a48c8812d516089 | nordstrom | sale
+- [ ] https://www.dealnews.com/ | dealnews | CTIA Jobs
+- [ ] https://estatesales.org/estate-sales/ny/staten-island | estatesales | staten island
+- [ ] https://www.repvue.com/community | repvue | community
+- [ ] https://www.careerbuilder.com/job-details/enterprise-account-executive-atlanta-atlanta-ga--67f1a9e9-ccd5-4d2b-9146-ec6f9d160b63 | careerbuilder | enterprise account executive atlanta atlanta ga  67f1a9e9 ccd5 4d2b 9146 ec6f9d160b63
+- [ ] https://builtin.com/job/client-account-executive-t-mobile/12108217 | builtin | 12108217
+- [ ] https://www.jobware.de/job/sales-account-manager-m-f-d-063565532 | jobware | sales account manager m f d 063565532
+- [ ] https://www.karriere.de/mein-naechster-job/beschaeftigungschancen-itk-markt-darum-duerfen-mitarbeiter-der-digitalbranche-wieder-hoffen/26009698.html | karriere | 26009698.html
+- [ ] https://germantechjobs.de/en/jobs/DevOps/all | germantechjobs | all
+
 - [ ] https://fibi.live/business-internet-atlanta | fibi | business internet atlanta
 - [ ] https://nextraise.ai/jobs/sales-channel-regional-partners-southeast-at-meter-0d0e3d9cb36c | nextraise | sales channel regional partners southeast at meter 0d0e3d9cb36c
 - [ ] https://center.jobs.personio.de/job/2881315 | center | 2881315
